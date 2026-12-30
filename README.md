@@ -59,9 +59,9 @@ python transcribir/transcribir.py URL     # a video to text, on your PC (pip ins
 The reviewer exists because of something that happened to us: the rule "the first thing read says who it is for or what they gain, in 3 to 6 words" was written in a very nice document, and the agents broke it anyway. A rule nobody executes does not get followed.
 
 ```
-FALLA piezas/reel-12.json
-   falla: el gancho habla de ti («Empecé con 3 clientes»): que diga para quién es o qué gana quien mira
-   falla: lámina 3: la barra «Con plan» mide 10 y dice 42
+FAIL  piezas/reel-12.json
+   fail: the hook is about you (“I started with 3 clients”). Say who it is for or what they gain
+   fail: slide 3: bar “With a plan” measures 10 but says 42
 ```
 
 ## The method
