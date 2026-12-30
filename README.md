@@ -1,60 +1,62 @@
 # Agencia de contenido
 
-**La agencia de tus marcas, en tu computadora: qué toca publicar, qué grabar, cómo cerrar la venta y un equipo de agentes que escribe. Tú apruebas.**
+**English** · [Español](README.es.md)
 
-*A content agency you run on your own machine: weekly plan, shooting list, carousels, sales-call guide, live-class slides and AI agents that draft while you approve. No server, no account, no dependencies. The interface is in Spanish.*
+**Your brands' content agency, on your computer: what to publish, what to record, how to close the sale, and a team of agents that drafts. You approve.**
+
+The interface is in Spanish for now.
 
 ![Agencia de contenido](docs/agencia.gif)
 
-| Sección | Qué resuelve |
+| Section | What it handles |
 |---|---|
-| **Semana** | Un perfil por marca, con sus piezas del día, historias, 4 destacadas, anuncios, oferta, campaña y casos de éxito |
-| **Grabar** | Los guiones de la semana en orden, con un modo para leer en grande, y la sesión de fotos |
-| **Calendario** | Todas tus marcas juntas, por mes o por semana |
-| **Cierre** | La guía de la llamada: preguntas, objeciones, señales, ficha de cada persona y nota de la llamada |
-| **Clases** | Las láminas de tu clase en vivo, con reloj y notas que solo ves tú |
-| **Configuración** | El método entero, el banco de ideas, los formatos que rindieron 3 veces más y tus referentes |
+| **Semana** | One profile per brand, with its daily pieces, stories, 4 highlights, ads, offer, campaign, and case studies |
+| **Grabar** | The week's scripts in order, with a large-text reading mode, and the photo shoot |
+| **Calendario** | All your brands together, by month or by week |
+| **Cierre** | The call guide: questions, objections, signals, a sheet for each person, and call notes |
+| **Clases** | Slides for your live class, with a timer and notes only you see |
+| **Configuración** | The full method, the idea bank, the formats that performed 3x better, and your references |
 
-## Probarla en un minuto
+## Try it in a minute
 
-Necesitas Node 22 o más. No se instala nada.
+You need Node 22+. Nothing to install.
 
 ```bash
 git clone https://github.com/equipoinvisible/agencia-de-contenido && cd agencia-de-contenido
-node server.mjs            # abre http://127.0.0.1:4173 con 3 marcas inventadas
+node server.mjs            # opens http://127.0.0.1:4173 with 3 made-up brands
 ```
 
-Cuando quieras usarla con las tuyas:
+When you want to use it with your own:
 
-1. Cambia `web/config.js`: tus marcas, sus colores, a quién ayudan y qué no dicen nunca.
-2. `node server.mjs --nuevo` guarda una copia de lo que hay y empieza con la base vacía.
+1. Edit `web/config.js`: your brands, their colors, who they help, and what they never say.
+2. `node server.mjs --nuevo` saves a backup of what is there and starts with an empty database.
 
-Lo que escribes queda en `datos/mio.json`, en tu computadora. `datos/mio*.json` está en `.gitignore` (esto no afecta a archivos ya rastreados); los archivos de ejemplo en `datos/` sí se incluyen en el repositorio. Comprueba qué archivos vas a subir.
+Everything you write is saved to `datos/mio.json`, on your computer. `datos/mio*.json` is in `.gitignore` (this does not affect already-tracked files); the example files in `datos/` are included in the repository. Check which files you are about to push.
 
-## Con qué IA
+## Which AI it uses
 
-Con la que ya tengas en la terminal. Si está Claude Code, la app lo encuentra sola y puede escribir ideas, rehacer una pieza o revisar una llamada. Otra IA:
+Whichever one you already have in your terminal. If Claude Code is installed, the app finds it automatically and can draft ideas, rework a piece, or review a call. Another AI:
 
 ```bash
 AGENCIA_IA="mi-comando --su-modo" node server.mjs
 ```
 
-La app le pasa solo el texto del pedido y le quita las herramientas: no lee tus archivos ni corre comandos. Sin IA, todo lo demás funciona igual.
+The app only passes the prompt text and strips its tools: it cannot read your files or run commands. Without AI, everything else works the same.
 
-En `agentes/` hay 2 instrucciones listas para Claude Code, Codex o el agente que uses: una escribe el día de una marca y la otra decide qué aplicar de lo que guardas.
+In `agentes/` there are 2 ready-to-use instruction sets for Claude Code, Codex, or whichever agent you use: one writes a brand's day and the other decides what to apply from what you save.
 
-## Lo que trae además
+## What else is included
 
 ```bash
-node carruseles/hacer.mjs                 # láminas de 1080 × 1350 desde un JSON
-python revisor/revisar.py piezas/*.json   # tus reglas, ejecutadas: si una falla, no se guarda
-node server.mjs --sumar piezas/reel-12.json   # con la app abierta: entra como borrador, y tú apruebas
-python transcribir/transcribir.py URL     # un video a texto, en tu PC (pip install faster-whisper yt-dlp, y ffmpeg)
+node carruseles/hacer.mjs                 # 1080 × 1350 slides from a JSON
+python revisor/revisar.py piezas/*.json   # your rules, executed: if one fails, it is not saved
+node server.mjs --sumar piezas/reel-12.json   # with the app open: enters as a draft, and you approve
+python transcribir/transcribir.py URL     # a video to text, on your PC (pip install faster-whisper yt-dlp, and ffmpeg)
 ```
 
-![Láminas dibujadas desde un JSON](docs/laminas.jpg)
+![Slides drawn from a JSON](docs/laminas.jpg)
 
-El revisor existe por algo que nos pasó: la regla «lo primero que se lee dice para quién es o qué gana, en 3 a 6 palabras» estaba escrita en un documento muy bonito, y los agentes la rompían igual. Una regla que nadie ejecuta no se cumple.
+The reviewer exists because of something that happened to us: the rule "the first thing read says who it is for or what they gain, in 3 to 6 words" was written in a very nice document, and the agents broke it anyway. A rule nobody executes does not get followed.
 
 ```
 FALLA piezas/reel-12.json
@@ -62,26 +64,26 @@ FALLA piezas/reel-12.json
    falla: lámina 3: la barra «Con plan» mide 10 y dice 42
 ```
 
-## El método
+## The method
 
-Está adentro, en Configuración → Método: cuánto se queda la gente, contenido para que te encuentren y contenido para que te compren, los 10 pasos que recorre quien termina comprando, qué medir a las 72 horas y cómo pasar de un comentario a un cliente.
+It is inside the app, under Configuración → Método: how long people stay, content to get found and content to get bought from, the 10 steps someone goes through before buying, what to measure at 72 hours, and how to turn a comment into a client.
 
-No es de nadie. Es cómo funcionan las redes y las ventas, contado simple. Pruébalo y quédate con lo que tus números confirmen.
+It does not belong to anyone. It is how social media and sales work, explained simply. Try it and keep what your numbers confirm.
 
-## Lo que no hace
+## What it does not do
 
-- No publica, no manda mensajes y no gasta dinero. Deja todo listo y decides tú.
-- No conecta tu Google Calendar ni lee tus métricas: las anotas.
-- No es para varias personas a la vez por internet. Escucha solo en tu computadora.
-- Las 3 marcas de ejemplo son inventadas, con sus números y sus casos.
-- Úsala para estudiar a otros, no para copiarlos. Respeta las condiciones de cada red.
+- It does not publish, send messages, or spend money. It gets everything ready and you decide.
+- It does not connect to your Google Calendar or read your metrics: you log them yourself.
+- It is not meant for multiple people over the internet. It only listens on your computer.
+- The 3 example brands are made up, along with their numbers and case studies.
+- Use it to study others, not to copy them. Respect each platform's terms.
 
-## Pruebas
+## Tests
 
 ```bash
 npm test
 ```
 
-## Licencia
+## License
 
-MIT. Cópiala, cámbiala y úsala para vender. Las letras se piden a Google Fonts.
+MIT. Copy it, change it, and use it to sell. Fonts are loaded from Google Fonts.
