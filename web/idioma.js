@@ -4,7 +4,7 @@ function cambiarIdioma() {
   location.reload();
 }
 
-function traductor(dic) {
+function traductor(dic, partes = {}) {
   dic = {"Agencia de contenido":"Content agency", "de contenido":"for content", Semana:"Week", Grabar:"Film",
     Calendario:"Calendar", Cierre:"Closing", Sistema:"System", Idea:"Idea", "Sin fecha":"Undated",
     "esta semana":"this week", "Guion listo":"Script ready", "En edición":"Editing", Publicado:"Published",
@@ -14,7 +14,7 @@ function traductor(dic) {
     Técnica:"Technique", "Error a evitar":"Mistake to avoid", "Filtro Cal.com":"Cal.com filter", Borrador:"Draft",
     "En prueba":"Testing", Probada:"Tested", Ganadora:"Winner", Descartada:"Discarded",
     "Orden: Más recientes":"Sort: Latest", "Orden: Más usadas":"Sort: Most used", "Orden: Efectividad":"Sort: Effectiveness",
-    "Antes de grabar":"Before filming", Evita:"Avoid", Mejor:"Better", "Guardar":"Save", "Cancelar":"Cancel", "Cerrar":"Close", ...dic};
+    "Antes de grabar":"Before filming", Evita:"Avoid", Mejor:"Better", "Guardar":"Save", "Cancelar":"Cancel", "Cerrar":"Close", ...partes, ...dic};
   const dias = "lunes martes miércoles jueves viernes sábado domingo".split(" ");
   const meses = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(" ");
   const nombres = Object.create(null);
@@ -46,6 +46,22 @@ function traductor(dic) {
     const patron = es.split(variable).map(s => s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
     const re = new RegExp("^" + partes.reduce((s,x,i) => s + (x.startsWith("@") ? "(@\\w+(?:\\.\\w+)*)" : "(\\d+)") + patron[i+1], patron[0]) + "$");
     patrones.push([re,en]);
+  }
+  // Frases que la app arma por trozos («Minuto » + «0–3»). Si lo demás está en español, es contenido de la persona y no se toca.
+  const L = "[\\p{L}\\p{N}]", borde = new RegExp(L, "u");
+  const trozos = Object.keys(partes).length && new RegExp(Object.keys(partes).sort((a,b) => b.length-a.length)
+    .map(k => (borde.test(k[0]) ? `(?<!${L})` : "")+k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+(borde.test(k.at(-1)) ? `(?!${L})` : "")).join("|"), "gu");
+  const espanol = /[áéíóúñ¿¡]|(?<!\p{L})(?:de|del|la|el|los|las|que|para|con|una|un|tu|se|y|por|al|en|es)(?!\p{L})/iu;
+  const fechas = s => s.replace(/(?<!\p{L})(\d+ )?(\p{L}{3,10})\.?(?!\p{L})/gu, (x,n,p) => !nombre(p) ? x : (n || "")+(n ? nombre(p) : dia(p)));
+  const vistos = new Map();
+  function porPartes(s) {
+    if (!trozos) return s;
+    if (vistos.has(s)) return vistos.get(s);
+    const resto = fechas(s.replace(trozos, " · "));
+    const r = s.search(trozos) < 0 || espanol.test(resto) ? s : fechas(s.replace(trozos, x => partes[x]));
+    if (vistos.size > 5000) vistos.clear();
+    vistos.set(s, r);
+    return r;
   }
   function traducir(s) {
     if (Object.hasOwn(dic,s)) return dic[s];
@@ -89,7 +105,7 @@ function traductor(dic) {
         return en.replace(variable, () => m[++i]);
       }
     }
-    return s;
+    return porPartes(s);
   }
   return s => s.replace(/^(\s*)([\s\S]*?)(\s*)$/, (_,a,b,c) => a+traducir(b)+c);
 }
@@ -127,4 +143,4 @@ function observar(traducir) {
 }
 
 if (typeof document !== "undefined" && document.documentElement.lang === "en")
-  fetch("/idioma/en.json").then(r => r.json()).then(dic => observar(traductor(dic)));
+  Promise.all(["en","partes"].map(x => fetch("/idioma/"+x+".json").then(r => r.json()))).then(([dic,partes]) => observar(traductor(dic,partes)));
