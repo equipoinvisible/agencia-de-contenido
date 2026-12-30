@@ -1490,7 +1490,7 @@ function vCampana(k,c){
       fichaEst(kv("Precio",o.precio),kv("Cupos",o.cupos)),fichaEst(kv("Empieza",o.inicio),kv("Termina",o.fin),kv("Cierra la inscripción",o.cierre)),
       (o.bono||o.garantia)&&fichaEst(kv("Bono por entrar a tiempo",o.bono),kv("Garantía",o.garantia))),listaEst("La urgencia, y por qué es verdad",o.urgencia)),
     filasEst(c.pasos).length>0&&seccionEst("Paso a paso",pasosEst(c.pasos,x=>[tituloEst(x.t),textoEst(x.d)])),
-    cl&&seccionEst("La clase, minuto a minuto",h("b",null,cl.titulo),textoEst(cl.promesa),kv("Cuándo",diaLargo(cl.fecha)+", "+cl.hora),kv("Dónde",cl.donde),kv("La hoja que llenan",cl.hoja),
+    cl&&seccionEst("La clase, minuto a minuto",h("b",null,cl.titulo),textoEst(cl.promesa),kv("Cuándo",(fechaValida(cl.fecha)?diaLargo(cl.fecha):cl.fecha)+", "+cl.hora),kv("Dónde",cl.donde),kv("La hoja que llenan",cl.hoja),
       ...filasEst(cl.guion).map(x=>h("details",{class:"mas"},h("summary",null,h("span",null,h("span",{class:"cam-min"},x.min)," ",x.parte)),
         h("div",{class:"est-ficha"},kv("En la lámina",x.lamina),kv("Di",x.di),kv("Por qué",x.por_que))))),
     anuncios.length>0&&seccionEst("Anuncios listos para grabar",...anuncios.map(x=>fichaEst(h("div",{class:"row"},etiquetaEst(x.publico),h("span",{class:"small muted"},x.cuando)),tituloEst(x.nombre),

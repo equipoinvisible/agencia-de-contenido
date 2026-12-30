@@ -51,8 +51,8 @@ function traductor(dic) {
     if (Object.hasOwn(dic,s)) return dic[s];
     if (/^[a-záéíóú]+\.?$/i.test(s) && nombre(s)) return dia(s);
     let m;
-    if ((m = /^(Fuente: |Computadora: |Dificultad: |Por qué: |Si te dice |Si )(.+)$/.exec(s)))
-      return ({"Fuente: ":"Source: ","Computadora: ":"Computer: ","Dificultad: ":"Difficulty: ","Por qué: ":"Why: ","Si te dice ":"If they say ","Si ":"If "})[m[1]]+m[2];
+    if ((m = /^(La piden: |Fuente: |Computadora: |Dificultad: |Por qué: |Si te dice |Si )(.+)$/.exec(s)))
+      return ({"La piden: ":"Requested by: ","Fuente: ":"Source: ","Computadora: ":"Computer: ","Dificultad: ":"Difficulty: ","Por qué: ":"Why: ","Si te dice ":"If they say ","Si ":"If "})[m[1]]+m[2];
     if ((m = /^([a-záéíóú]+) de (\d{4})$/i.exec(s)) && nombre(m[1])) return nombre(m[1])+" "+m[2];
     if ((m = /^(\d+)(?: ([a-z]+)\.?)?\s*[–-]\s*(\d+) ([a-z]+)\.?$/i.exec(s)) && nombre(m[4]) && (!m[2] || nombre(m[2])))
       return (nombre(m[2] || m[4]))+" "+m[1]+(m[2] ? " – "+nombre(m[4])+" " : "–")+m[3];
