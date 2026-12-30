@@ -29,7 +29,7 @@ Cuando quieras usarla con las tuyas:
 1. Cambia `web/config.js`: tus marcas, sus colores, a quién ayudan y qué no dicen nunca.
 2. `node server.mjs --nuevo` guarda una copia de lo que hay y empieza con la base vacía.
 
-Lo que escribes queda en `datos/mio.json`, en tu computadora. Esa carpeta no se sube: está en `.gitignore`.
+Lo que escribes queda en `datos/mio.json`, en tu computadora. `datos/mio*.json` está en `.gitignore` (esto no afecta a archivos ya rastreados); los archivos de ejemplo en `datos/` sí se incluyen en el repositorio. Comprueba qué archivos vas a subir.
 
 ## Con qué IA
 
