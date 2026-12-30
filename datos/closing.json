@@ -1,0 +1,668 @@
+{
+ "principio": "La llamada existe para ayudar a la pareja a decidir con claridad si trabajar juntos tiene sentido ahora. Si no encaja con sus metros, tiempos o presupuesto, se dice con calma y se cierra bien.",
+ "notaFuentes": "Ejemplo inventado para la demo.",
+ "marcas": {
+  "arco": {
+   "slug": "arco",
+   "apertura": {
+    "duracion": "3–5 min",
+    "pasos": [
+     {
+      "t": "Saluda",
+      "dice": "Hola, qué gusto verlos. ¿Me escuchan y me ven bien desde ahí?",
+      "nota": "Baja la tensión inicial y confirma audio sin apurar."
+     },
+     {
+      "t": "Interésate",
+      "dice": "Vi que están por mudarse a un depto chico. ¿Cómo vienen con las cajas y el entusiasmo?",
+      "nota": "Conecta con el momento real que vive la pareja antes de hablar de trabajo."
+     },
+     {
+      "t": "Marca el plan",
+      "dice": "La idea de estos 25 minutos es mirar qué necesitan resolver en el depto y ver si mi forma de trabajar les sirve.",
+      "nota": "Quita el miedo a una llamada de presión comercial."
+     },
+     {
+      "t": "Aclara el cierre",
+      "dice": "Si al final vemos que encaja, les muestro cómo sería el proceso; si prefieren hacerlo solos, se llevan igual dos ideas claras.",
+      "nota": "Da tranquilidad para hablar con sinceridad sobre dudas y presupuesto."
+     },
+     {
+      "t": "Pide contexto",
+      "dice": "¿Quieren contarme un poco qué es lo que más los traba hoy con el espacio?",
+      "nota": "Abre la conversación y deja que hablen ambos integrantes."
+     }
+    ],
+    "respuestas": [
+     {
+      "si": "Solo queríamos saber el precio",
+      "tu": "Claro, se los cuento enseguida con total transparencia. Antes déjenme entender qué ambientes quieren resolver para no darles un número al aire."
+     },
+     {
+      "si": "Aún no tenemos las llaves",
+      "tu": "Es justo el mejor momento para pensar el plano sin apuro. Cuéntenme qué tienen hoy, si un plano comercial o fotos de la visita."
+     },
+     {
+      "si": "Falta mi pareja en la llamada",
+      "tu": "No pasa nada. Aprovechamos para ordenar opciones y te dejo todo por escrito en una hoja corta para que lo hablen tranquilos en casa."
+     }
+    ],
+    "puente": "Con esto que me contaron, les hago unas preguntas cortas para ubicar bien el espacio."
+   },
+   "ofertaVenta": "Diseño de distribución 60 m²",
+   "fk": "arco",
+   "nombre": "Estudio Arco",
+   "titulo": "@estudioarco",
+   "tipo": "B2C",
+   "oferta": "Plano de distribución, lista de muebles y guía de luz",
+   "ticket": "USD 450 (ejemplo)",
+   "dificultad": "Bajo-medio",
+   "dificultadNota": "Deciden en pareja; necesitan ver cómo se aplica a su plano antes de comprometerse.",
+   "dificultadFuente": "Criterio de ejemplo para la demo",
+   "reglaRoja": null,
+   "cliente": "Parejas que estrenan un departamento de menos de 60 m², compran o alquilan por primera vez juntas y quieren evitar gastos equivocados en muebles grandes, falta de guardado o iluminación fría.",
+   "dolor": "Miedo a comprar un sillón o mesa que ahogue el living, discusiones por no ponerse de acuerdo con el estilo y sensación de que nada entra bien en pocos metros.",
+   "dolorFuente": "Situaciones típicas del perfil de demo",
+   "preguntas": [
+    {
+     "n": 1,
+     "bloque": "Espacio actual",
+     "texto": "¿Cuántos metros tiene el departamento y qué ambientes sienten hoy más difíciles de acomodar?",
+     "porque": "Ubica el alcance real antes de proponer nada.",
+     "fuente": "Diagnóstico básico de plano"
+    },
+    {
+     "n": 2,
+     "bloque": "Uso diario",
+     "texto": "¿Trabajan desde casa algunos días o reciben gente a cenar seguido?",
+     "porque": "Define si el living necesita escritorio y mesa extensible.",
+     "fuente": "Rutina real de la pareja"
+    },
+    {
+     "n": 3,
+     "bloque": "Lo que ya tienen",
+     "texto": "¿Qué muebles traen sí o sí de la casa anterior y cuáles todavía no compraron?",
+     "porque": "Evita diseñar algo que los obligue a tirar muebles buenos.",
+     "fuente": "Cuidado del presupuesto"
+    },
+    {
+     "n": 4,
+     "bloque": "Guardado",
+     "texto": "¿Qué cosas de todos los días no tienen hoy un lugar fijo y terminan arriba de la mesa?",
+     "porque": "Saca a la luz la necesidad real de guardado cerrado.",
+     "fuente": "Orden cotidiano"
+    },
+    {
+     "n": 5,
+     "bloque": "Acuerdo en pareja",
+     "texto": "¿En qué coinciden los dos sobre cómo quieren sentir la casa y en qué dudan todavía?",
+     "porque": "Hace visibles gustos distintos para integrarlos en el proyecto.",
+     "fuente": "Decisión compartida"
+    },
+    {
+     "n": 6,
+     "bloque": "Presupuesto real",
+     "texto": "Además del diseño, ¿cuánto quieren destinar en los próximos meses a muebles y luz?",
+     "porque": "Asegura propuestas comprables y sin frustración.",
+     "fuente": "Viabilidad práctica"
+    },
+    {
+     "n": 7,
+     "bloque": "Tiempos",
+     "texto": "¿Para qué fecha quieren tener resuelto lo principal y qué puede esperar una segunda etapa?",
+     "porque": "Ordena prioridades sin inventar urgencias.",
+     "fuente": "Planificación honesta"
+    },
+    {
+     "n": 8,
+     "bloque": "Criterio de decisión",
+     "texto": "¿Qué necesitarían ver de mi trabajo para sentir tranquilidad antes de decidir si avanzamos?",
+     "porque": "Aclara dudas reales sin forzar un sí inmediato.",
+     "fuente": "Transparencia de proceso"
+    }
+   ],
+   "ajustesTacticos": [
+    {
+     "titulo": "Compartir pantalla sobre su plano",
+     "texto": "Si mandaron el plano antes, ábrelo cinco minutos para señalar dos medidas concretas de paso o luz. Ver su propia casa en pantalla aclara más que cualquier discurso.",
+     "fuente": "Práctica de estudio",
+     "v2": true
+    },
+    {
+     "titulo": "Escuchar a los dos por igual",
+     "texto": "Cuando uno habla casi toda la llamada, invita al otro con una pregunta directa sobre su rincón favorito o su rutina. Una decisión apurada de uno solo se traba después.",
+     "fuente": "Dinámica de parejas",
+     "v2": true
+    },
+    {
+     "titulo": "Dejar resumen escrito tras la llamada",
+     "texto": "Envía en menos de dos horas un mensaje corto con el alcance, precio, plazo y qué incluye. Así pueden revisarlo tranquilos sin tener que recordar todo de memoria.",
+     "fuente": "Claridad post-llamada",
+     "v2": true
+    }
+   ],
+   "objeciones": [
+    {
+     "n": 1,
+     "objecion": "Lo tenemos que hablar entre los dos",
+     "respuesta": "Es lo más sano. Les mando ahora un resumen de una página con lo que incluye y el valor para que lo miren tranquilos. ¿Les sirve que les escriba el jueves para saber qué decidieron, sin compromiso?",
+     "porque": "Respeta el tiempo de la pareja y acuerda un seguimiento claro.",
+     "fuente": "Respeto a la decisión compartida"
+    },
+    {
+     "n": 2,
+     "objecion": "Ahora se nos va un poco de presupuesto",
+     "respuesta": "Gracias por decírmelo directo. Si el gasto fuerte hoy está en la mudanza, no conviene apretarse. Podemos mirar solo la sesión puntual de plano o pueden usar la guía gratuita y volver cuando estén listos para amoblar.",
+     "porque": "Cuida la relación a mediano plazo y evita vender algo que genere estrés financiero a la pareja recién mudada.",
+     "fuente": "Venta ética sin presión",
+     "v2": true
+    },
+    {
+     "n": 3,
+     "objecion": "El departamento es alquilado, no sabemos si vale la pena",
+     "respuesta": "Justamente por ser alquilado diseñamos sin obras fijas: muebles que te llevas en la próxima mudanza, iluminación enchufable y guardado modular. La inversión queda en piezas tuyas, no en la pared.",
+     "porque": "Separa el diseño de las reformas permanentes.",
+     "fuente": "Enfoque práctico en alquileres"
+    },
+    {
+     "n": 4,
+     "objecion": "Ya compramos el sillón y la mesa",
+     "respuesta": "Perfecto, partimos de esas medidas exactas para acomodar el resto alrededor. El trabajo consiste en ordenar circulación, guardado y luz para que lo que ya tienen se luzca mejor y no sobre nada.",
+     "porque": "Elimina el miedo a tener que descartar compras recientes.",
+     "fuente": "Adaptación al mobiliario existente",
+     "v2": true
+    },
+    {
+     "n": 5,
+     "objecion": "Queremos ir comprando de a poco",
+     "respuesta": "Es la mejor forma de amoblar. Tener el plano completo al principio te deja comprar una pieza por mes sabiendo que cuando llegue la última todo va a encajar en medida y color.",
+     "porque": "Muestra que el plano ordena compras por etapas.",
+     "fuente": "Proceso por fases"
+    },
+    {
+     "n": 6,
+     "objecion": "Nos da miedo que quede muy frío o de catálogo",
+     "respuesta": "Antes de proponer nada revisamos fotos de cosas que ya disfrutan y cómo viven el domingo. El plano tiene que acompañar sus libros, plantas y rutinas, no parecer un hotel.",
+     "porque": "Confirma que el diseño parte de la vida real de la pareja.",
+     "fuente": "Criterio de diseño habitable",
+     "v2": true
+    }
+   ],
+   "noDecir": [
+    {
+     "texto": "Este precio vale solo si reservan antes de cortar la llamada; mañana sube y se cierra el cupo.",
+     "fuente": "Nunca usar urgencia falsa ni presionar a decidir en caliente."
+    },
+    {
+     "texto": "Con este diseño les garantizo que su departamento va a valer mucho más cuando lo vendan.",
+     "fuente": "No prometer retornos económicos imposibles de asegurar."
+    },
+    {
+     "texto": "Si no contratan hoy van a terminar tirando la plata en muebles malos.",
+     "fuente": "Evitar el miedo como palanca de venta."
+    },
+    {
+     "texto": "No hace falta que lo consultes con tu pareja, seguro le va a encantar.",
+     "fuente": "Respetar siempre que las decisiones de casa son de a dos."
+    }
+   ],
+   "duracion": {
+    "tiempo": "25–30 min",
+    "minMax": 30,
+    "computadora": "Recomendada",
+    "porque": "En pantalla grande se ve bien el plano del departamento y las referencias de medidas. En menos de 30 minutos alcanza para diagnosticar, responder dudas y explicar la propuesta sin cansar.",
+    "fuente": "Formato práctico de llamada de estudio"
+   },
+   "calcom": [
+    {
+     "n": 1,
+     "pregunta": "¿Cuántos m² tiene el depto?",
+     "detalle": "Aproximado, sin precisar decimales.",
+     "porque": "Confirma si encaja en el foco de menos de 60 m².",
+     "fuente": "Filtro de alcance"
+    },
+    {
+     "n": 2,
+     "pregunta": "¿Qué ambiente quieren resolver primero y cuál es la traba principal?",
+     "detalle": "Por ejemplo: living comedor con poco paso o falta de guardado en dormitorio.",
+     "porque": "Permite llegar a la llamada con dos ideas preparadas.",
+     "fuente": ""
+    },
+    {
+     "n": 3,
+     "pregunta": "¿Tienen plano o fotos del espacio para mirar juntos?",
+     "detalle": "Puede ser un croquis a mano o captura del aviso.",
+     "porque": "Hace que la conversación sea concreta desde el minuto uno.",
+     "fuente": "Preparación visual"
+    },
+    {
+     "n": 4,
+     "pregunta": "¿Están los dos en la llamada o prefieren resumen para revisarlo luego?",
+     "detalle": "Así organizamos mejor los 25 minutos.",
+     "porque": "Evita sorpresas al cierre y cuida los tiempos de ambos.",
+     "fuente": "Cuidado de la conversación"
+    }
+   ]
+  }
+ },
+ "general": {
+  "apertura": {
+   "titulo": "Cómo abrir sin incomodidad",
+   "intro": "Los primeros cinco minutos definen si la otra persona siente que está en una charla útil o en un interrogatorio comercial. Abrir bien significa saludar con calma, agradecer el tiempo, poner las reglas claras sobre la mesa y confirmar que decir que no está perfectamente bien. Cuando quitas la presión desde el inicio, la gente cuenta la verdad sobre su situación, sus dudas y su presupuesto, y así ambos pueden decidir mejor.",
+   "partes": [
+    {
+     "t": "Saludo breve y prueba técnica",
+     "que": "Saluda por su nombre, sonríe sin sobreactuar y confirma audio y cámara antes de empezar a hablar del proyecto.",
+     "porque": "Resuelve lo técnico rápido y evita repetir frases incómodas al inicio.",
+     "fuente": "Guía de demo"
+    },
+    {
+     "t": "Charla breve de contexto real",
+     "que": "Retoma un dato que dejaron en el formulario de reserva para mostrar que leíste su caso antes de conectarte.",
+     "porque": "Demuestra atención genuina y ahorra preguntas repetidas.",
+     "fuente": "Preparación previa"
+    },
+    {
+     "t": "Agenda transparente de la llamada",
+     "que": "Explica en dos frases cómo se reparte el tiempo: primero escuchar su caso, luego responder dudas y ver si tiene sentido trabajar juntos.",
+     "porque": "Ordena la charla y reduce la incertidumbre de quien agenda por primera vez.",
+     "fuente": "Estructura clara"
+    },
+    {
+     "t": "Permiso explícito para decir no",
+     "que": "Di con naturalidad que si no es el momento o no encaja el servicio, se dice sin problema y quedan en buenos términos.",
+     "porque": "Baja la defensiva y vuelve más sinceras las respuestas siguientes.",
+     "fuente": "Venta consultiva honesta"
+    },
+    {
+     "t": "Confirmación de tiempo disponible",
+     "que": "Pregunta si siguen contando con los 25 o 30 minutos completos para no apurar el cierre.",
+     "porque": "Evita cortes bruscos justo cuando llegan las preguntas importantes.",
+     "fuente": "Respeto por la agenda"
+    },
+    {
+     "t": "Primera pregunta abierta",
+     "que": "Invita a contar con sus palabras qué quieren lograr y qué los frenó hasta hoy.",
+     "porque": "Cede el protagonismo y te permite escuchar sus prioridades reales.",
+     "fuente": "Escucha activa"
+    }
+   ],
+   "errores": [
+    {
+     "mal": "Empezar presentando tu currículum cinco minutos",
+     "bien": "Escuchar primero su caso y contar solo la parte de tu experiencia que les sirve hoy."
+    },
+    {
+     "mal": "Ocultar el precio hasta el último segundo",
+     "bien": "Responder con claridad apenas preguntan y explicar qué incluye ese valor."
+    },
+    {
+     "mal": "Hablar más tiempo que el cliente",
+     "bien": "Dejar silencios breves para que completen sus ideas sin interrumpir."
+    },
+    {
+     "mal": "Prometer resultados que dependen de terceros",
+     "bien": "Explicar qué depende de tu trabajo y qué requiere participación del cliente."
+    },
+    {
+     "mal": "Forzar una respuesta antes de cortar",
+     "bien": "Acordar un día concreto para confirmar si prefieren pensarlo en casa."
+    }
+   ],
+   "fuente": "Buenas prácticas de conversación honesta redactadas como ejemplo para esta demo."
+  },
+  "resumenVenta": "Escuchar primero, confirmar si realmente puedes ayudar, explicar alcance y precio sin rodeos y respetar el tiempo de decisión.",
+  "despuesPago": "Enviar bienvenida el mismo día con las fechas de entrega, lista breve de lo que el cliente debe compartir (plano, fotos o medidas) y canal único de mensajes para trabajar con orden.",
+  "secciones": [
+   {
+    "titulo": "Preparación antes de entrar a la llamada",
+    "resumen": "Cinco minutos previos bastan para no improvisar y demostrar respeto por el tiempo de quien agendó.",
+    "items": [
+     {
+      "sub": "Leer el formulario",
+      "texto": "Revisa sus respuestas cinco minutos antes y anota dos preguntas específicas sobre su caso. Llegar preguntando algo que ya escribieron da sensación de rutina automática y quita confianza desde el comienzo.",
+      "fuente": "Hábito básico de atención"
+     },
+     {
+      "sub": "Tener ejemplos a mano",
+      "texto": "Prepara un solo archivo limpio con tu proceso, plazos y un ejemplo de entregable real (con permiso o anónimo). Mostrar cómo se ve el trabajo terminado aclara dudas mucho mejor que explicarlo en abstracto.",
+      "fuente": "Claridad visual en pantalla",
+      "v2": true
+     },
+     {
+      "sub": "Probar entorno y luz",
+      "texto": "Cierra notificaciones ruidosas, silencia el teléfono y busca luz de frente. Una llamada limpia sin interrupciones transmite el mismo orden que prometes en tu servicio.",
+      "fuente": "Cuidado del espacio"
+     },
+     {
+      "sub": "Hoja de notas lista",
+      "texto": "Ten un cuaderno o documento abierto para anotar sus palabras exactas: medidas, fechas, dudas y presupuesto. Repetir sus términos al resumir demuestra que de verdad escuchaste.",
+      "fuente": "Escucha documentada"
+     }
+    ]
+   },
+   {
+    "titulo": "Cómo hacer preguntas que ayudan a pensar",
+    "resumen": "Las buenas preguntas no empujan hacia una respuesta; ayudan a que el cliente ordene lo que necesita.",
+    "items": [
+     {
+      "sub": "Una pregunta por vez",
+      "texto": "Evita encadenar tres preguntas en la misma frase porque la persona solo responde la última y se pierde lo importante. Haz una pregunta corta, cállate unos segundos y deja que piense con calma.",
+      "fuente": "Ritmo de conversación",
+      "v2": true
+     },
+     {
+      "sub": "Pedir ejemplos concretos",
+      "texto": "Cuando alguien dice que el espacio se siente incómodo o caótico, pregunta qué pasó la última vez que recibieron visitas o cocinaron. Lo concreto permite diseñar soluciones reales y no consejos genéricos.",
+      "fuente": "Diagnóstico práctico"
+     },
+     {
+      "sub": "Separar deseo y prioridad",
+      "texto": "Pregunta qué necesita quedar resuelto este mes y qué puede esperar medio año. Eso baja la ansiedad de querer resolver toda la casa de golpe y evita presupuestos imposibles.",
+      "fuente": "Orden de prioridades"
+     },
+     {
+      "sub": "Preguntar por intentos previos",
+      "texto": "Averigua qué probaron ya por su cuenta y por qué no los convenció. Te ahorra sugerir algo que ya descartaron y muestra qué criterio valoran.",
+      "fuente": "Aprender del historial",
+      "v2": true
+     },
+     {
+      "sub": "Validar presupuesto con naturalidad",
+      "texto": "Habla del presupuesto como un dato técnico más, igual que los metros cuadrados. No juzgues la cifra: úsala para decirles con franqueza qué alcance sí entra y cuál no.",
+      "fuente": "Transparencia financiera"
+     },
+     {
+      "sub": "Confirmar quién participa",
+      "texto": "Pregunta quién más va a usar el espacio o participar de la decisión. Incluir esa perspectiva desde el inicio evita cambios de último momento.",
+      "fuente": "Decisiones compartidas"
+     },
+     {
+      "sub": "Resumir antes de proponer",
+      "texto": "Antes de hablar de tu servicio, repite en tres puntos lo que entendiste y pregunta si falta algo. Si corrigen un detalle ahí, tu propuesta sale mucho más precisa.",
+      "fuente": "Verificación de escucha",
+      "v2": true
+     },
+     {
+      "sub": "Explorar restricciones reales",
+      "texto": "Pregunta por normas del edificio, contratos de alquiler o plazos de entrega. Conocer límites temprano evita prometer diseños que luego no se pueden ejecutar.",
+      "fuente": "Viabilidad real"
+     },
+     {
+      "sub": "Preguntar qué los frenaría",
+      "texto": "Anímate a preguntar si algo del proceso les genera duda o cansancio. Las objeciones que se nombran temprano se conversan bien; las que se callan enfrían el proyecto después.",
+      "fuente": "Sinceridad operativa"
+     },
+     {
+      "sub": "Evitar preguntas trampa",
+      "texto": "No hagas preguntas diseñadas para arrinconar un sí automático. Quien siente un truco pierde la confianza aunque necesite tu ayuda.",
+      "fuente": "Trato respetuoso"
+     },
+     {
+      "sub": "Cerrar el diagnóstico con claridad",
+      "texto": "Di abiertamente si puedes ayudarlos o si les conviene otro camino. Rechazar un caso que no encaja construye más reputación que aceptar un proyecto forzado.",
+      "fuente": "Criterio profesional",
+      "v2": true
+     }
+    ]
+   },
+   {
+    "titulo": "Cómo presentar la propuesta sin abrumar",
+    "resumen": "Cuenta solo lo que responde a lo que acaban de contarte, en pasos claros y lenguaje cotidiano.",
+    "items": [
+     {
+      "sub": "Conectar con su caso",
+      "texto": "Explica cada parte del servicio ligándola a un punto que mencionaron: por ejemplo, cómo el plano resuelve el paso del comedor y el guardado diario.",
+      "fuente": "Propuesta a medida"
+     },
+     {
+      "sub": "Mostrar qué reciben",
+      "texto": "Nombra los entregables en términos tangibles: plano acotado, lista de medidas de muebles, guía de iluminación y dos rondas de ajustes.",
+      "fuente": "Alcance verificable",
+      "v2": true
+     },
+     {
+      "sub": "Aclarar qué no incluye",
+      "texto": "Decir qué queda afuera —como dirección de obra o compra directa en tiendas— evita malentendidos durante el proyecto y da seriedad.",
+      "fuente": "Límites claros"
+     },
+     {
+      "sub": "Decir el precio sin titubear",
+      "texto": "Nombra el valor completo, las formas de pago y el plazo en una frase limpia, y luego haz silencio para que puedan preguntar lo que necesiten.",
+      "fuente": "Comunicación directa"
+     }
+    ]
+   },
+   {
+    "titulo": "Manejo honesto de dudas y frenos",
+    "resumen": "Una duda no es un ataque; es información que falta para decidir con tranquilidad.",
+    "items": [
+     {
+      "sub": "Validar antes de responder",
+      "texto": "Reconoce que la duda tiene sentido antes de explicar tu punto. Cuando alguien se siente escuchado, baja la guardia y escucha de verdad.",
+      "fuente": "Empatía básica"
+     },
+     {
+      "sub": "Distinguir duda real de mal momento",
+      "texto": "Pregunta si la traba es el alcance, el valor o el calendario. Si es mal momento real, no insistas: deja la puerta abierta con amabilidad.",
+      "fuente": "Lectura honesta",
+      "v2": true
+     },
+     {
+      "sub": "Ofrecer alternativas proporcionadas",
+      "texto": "Si el servicio completo queda grande, propone una versión más acotada o un recurso gratuito que les sirva hoy sin comprometer calidad.",
+      "fuente": "Opciones reales"
+     },
+     {
+      "sub": "Aceptar un no con elegancia",
+      "texto": "Agradece la sinceridad, comparte igual el tip útil prometido y despídete bien. Muchas consultas futuras nacen de llamadas que terminaron con respeto.",
+      "fuente": "Relación a largo plazo"
+     }
+    ]
+   },
+   {
+    "titulo": "Cierre limpio y pasos siguientes",
+    "resumen": "Toda llamada debe terminar con un próximo paso concreto acordado por ambas partes.",
+    "items": [
+     {
+      "sub": "Confirmar interés real",
+      "texto": "Pregunta cómo lo ven y si prefieren avanzar o tomarse un par de días para revisarlo tranquilos.",
+      "fuente": "Cierre sin apuro"
+     },
+     {
+      "sub": "Resumen breve por escrito",
+      "texto": "Manda un mensaje ordenado con alcance, fechas tentativas y valor para que no queden cabos sueltos.",
+      "fuente": "Documentación clara",
+      "v2": true
+     },
+     {
+      "sub": "Fecha exacta de seguimiento",
+      "texto": "Acuerda el día en que vuelves a escribir si están decidiendo, para no perseguir ni desaparecer.",
+      "fuente": "Seguimiento pactado"
+     },
+     {
+      "sub": "Registro inmediato",
+      "texto": "Anota dos líneas al cortar: qué buscaban, qué les frenó y cuándo volver a escribirles.",
+      "fuente": "Orden interno"
+     }
+    ]
+   },
+   {
+    "titulo": "Seguimiento respetuoso sin perseguir",
+    "resumen": "Un buen seguimiento acompaña la decisión y sabe cuándo cerrar la conversación.",
+    "items": [
+     {
+      "sub": "Primer mensaje útil",
+      "texto": "Al día acordado, pregunta si quedó alguna duda sobre el resumen o las medidas que conversaron.",
+      "fuente": "Seguimiento amable"
+     },
+     {
+      "sub": "Aportar un detalle concreto",
+      "texto": "Si recuerdas un dato útil sobre su caso, compártelo sin pedir nada a cambio en ese mensaje.",
+      "fuente": "Valor genuino",
+      "v2": true
+     },
+     {
+      "sub": "Máximo dos recordatorios",
+      "texto": "Si no responden tras dos mensajes espaciados, envía un cierre cordial avisando que dejas de escribir para no molestar.",
+      "fuente": "Límite de respeto"
+     },
+     {
+      "sub": "Dejar la puerta abierta",
+      "texto": "Recuerda que pueden escribir cuando retomen el proyecto, sin culpa ni incomodidad.",
+      "fuente": "Trato humano"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuándo conviene decir que no",
+    "resumen": "Elegir bien con quién trabajar protege tu tiempo y garantiza mejores resultados para tus clientes.",
+    "items": [
+     {
+      "sub": "Expectativas fuera de alcance",
+      "texto": "Si buscan una obra estructural o plazos imposibles, dilo desde la primera llamada y recomienda buscar un especialista en esa área.",
+      "fuente": "Honestidad técnica"
+     },
+     {
+      "sub": "Presupuesto insuficiente para ejecutar",
+      "texto": "Si pagar el diseño los deja sin margen para comprar lo básico, conviene esperar y compartirles la guía gratuita mientras ahorran.",
+      "fuente": "Cuidado del cliente",
+      "v2": true
+     },
+     {
+      "sub": "Falta de acuerdo interno",
+      "texto": "Si en la llamada queda claro que aún no saben si se mudan o qué quieren, sugiere pausar y volver cuando tengan esa definición.",
+      "fuente": "Madurez del proyecto"
+     },
+     {
+      "sub": "Desajuste de trato",
+      "texto": "Si no hay respeto mutuo desde el inicio, es mejor declinar con educación antes de comprometer semanas de trabajo.",
+      "fuente": "Límites saludables"
+     }
+    ]
+   },
+   {
+    "titulo": "Mejora continua después de cada llamada",
+    "resumen": "Revisar cinco minutos qué funcionó mejora más que copiar guiones rígidos.",
+    "items": [
+     {
+      "sub": "Anotar preguntas repetidas",
+      "texto": "Si tres personas preguntan lo mismo, conviértelo en un carrusel o agrégalo a la hoja previa a la llamada.",
+      "fuente": "Puente con contenido"
+     },
+     {
+      "sub": "Detectar dónde te apuraste",
+      "texto": "Revisa en qué momento hablaste de más o saltaste un silencio que podía dar información valiosa.",
+      "fuente": "Autoevaluación simple",
+      "v2": true
+     },
+     {
+      "sub": "Refinar el resumen escrito",
+      "texto": "Simplifica tu propuesta cada vez que notes que una frase genera confusión sobre plazos o entregables.",
+      "fuente": "Claridad progresiva"
+     },
+     {
+      "sub": "Usar el scorecard",
+      "texto": "Puntúa una llamada por semana con la grilla de abajo para ver avances concretos sin obsesionarte.",
+      "fuente": "Hábito de mejora"
+     }
+    ]
+   }
+  ]
+ },
+ "scorecard": {
+  "intro": "Grilla simple para revisar una llamada al terminar y ver si ayudaste a decidir con claridad, sin presión y con buena escucha.",
+  "fuente": "Herramienta interna de ejemplo para autoevaluación en la demo.",
+  "criterios": [
+   {
+    "key": "preparacion",
+    "n": 1,
+    "titulo": "Preparación previa",
+    "que": "Leíste las respuestas del formulario y trajiste dos preguntas concretas sobre su espacio.",
+    "max": 10,
+    "fuente": "Orden antes de entrar"
+   },
+   {
+    "key": "escucha",
+    "n": 2,
+    "titulo": "Escucha real",
+    "que": "Hablaste menos que el cliente y dejaste espacio para que ambos opinaran sin apuro.",
+    "max": 15,
+    "fuente": "Protagonismo del cliente"
+   },
+   {
+    "key": "apertura",
+    "n": 3,
+    "titulo": "Apertura sin tensión",
+    "que": "Explicaste el plan de la llamada y diste permiso explícito para decir no si no encaja.",
+    "max": 10,
+    "fuente": "Inicio transparente"
+   },
+   {
+    "key": "diagnostico",
+    "n": 4,
+    "titulo": "Diagnóstico claro",
+    "que": "Entendiste metros, rutina, muebles existentes, tiempos y presupuesto antes de proponer.",
+    "max": 15,
+    "fuente": "Preguntas útiles"
+   },
+   {
+    "key": "resumen",
+    "n": 5,
+    "titulo": "Resumen validado",
+    "que": "Repetiste en pocas líneas lo que entendiste y confirmaste que no faltaba nada clave.",
+    "max": 10,
+    "fuente": "Confirmación mutua"
+   },
+   {
+    "key": "propuesta",
+    "n": 6,
+    "titulo": "Propuesta simple",
+    "que": "Presentaste entregables, límites, plazos y precio en lenguaje cotidiano y conectado a su caso.",
+    "max": 15,
+    "fuente": "Claridad de oferta"
+   },
+   {
+    "key": "etica",
+    "n": 7,
+    "titulo": "Cero presión",
+    "que": "No usaste urgencia falsa, ni promesas exageradas, ni empujaste a decidir sin pensarlo.",
+    "max": 15,
+    "fuente": "Regla principal de demo"
+   },
+   {
+    "key": "cierre",
+    "n": 8,
+    "titulo": "Próximo paso claro",
+    "que": "Quedó pactado el envío del resumen y el día exacto de seguimiento o cierre cordial.",
+    "max": 10,
+    "fuente": "Seguimiento ordenado"
+   }
+  ],
+  "bandas": [
+   {
+    "cls": "hi",
+    "rango": "85–100",
+    "texto": "Conversación clara, serena y útil: la otra persona tiene todo para decidir bien.",
+    "fuente": "Referencia de demo"
+   },
+   {
+    "cls": "mid",
+    "rango": "65–84",
+    "texto": "Buena base, pero conviene ajustar un punto concreto como escucha o claridad de cierre.",
+    "fuente": ""
+   },
+   {
+    "cls": "lo",
+    "rango": "0–64",
+    "texto": "Se habló de más o faltó diagnóstico antes de presentar; repasa la apertura y las preguntas.",
+    "fuente": ""
+   }
+  ],
+  "reflexion": [
+   "¿Qué pregunta les ayudó más a ver con claridad su propio espacio?",
+   "¿En qué momento pude escuchar cinco segundos más antes de responder?",
+   "¿Qué duda repetida conviene transformar en un carrusel esta semana?"
+  ]
+ }
+}

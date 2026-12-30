@@ -1,0 +1,12 @@
+{
+  "gancho": {"min": 3, "max": 6, "en_primera_persona": false},
+  "laminas": {"min": 6, "max": 9},
+  "guion": {"palabras_min": 140, "palabras_max": 205},
+  "obligatorio": ["titulo", "gancho", "cta", "caption"],
+  "prohibido": [
+    {"que": "un dato sin comprobar", "patron": "\\[VERIFICAR|FALTA FUENTE"},
+    {"que": "una promesa médica", "patron": "\\b(cura|curar|garantizad[oa])\\b"},
+    {"que": "urgencia falsa", "patron": "[uú]ltimos cupos"}
+  ],
+  "cita_un_estudio_y_lo_muestra": true
+}

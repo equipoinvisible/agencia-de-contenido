@@ -1,0 +1,4 @@
+node_modules/
+salida/
+datos/mio*.json
+*.tmp

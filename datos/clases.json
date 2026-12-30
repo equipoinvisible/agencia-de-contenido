@@ -1,0 +1,189 @@
+[
+ {
+  "id": "arco",
+  "usuario": "@estudioarco",
+  "pal": {
+   "bg": "#111C24",
+   "fg": "#F4F7FA",
+   "mut": "#A3B4C2",
+   "ac": "#FF8A5B",
+   "sup": "#192833",
+   "li": "#2D4252",
+   "tinta": "#1A120E"
+  },
+  "cuando": "Jueves 19:00 · En vivo (45 min)",
+  "titulo": "Distribuye 50 m² sin equivocarte",
+  "promesa": "Sales con el paso a paso para medir tu departamento, ordenar los muebles grandes y elegir la luz antes de gastar.",
+  "guion": [
+   {
+    "min": "0–3",
+    "parte": "Bienvenida",
+    "di": "Buenas noches y gracias por sumarte. Hoy vamos a ver cómo distribuir un departamento de menos de 60 m² sin comprar muebles que estorben. Si tienes papel, lápiz y la cinta métrica cerca, tenlos a mano para ir marcando tu propio plano."
+   },
+   {
+    "min": "3–8",
+    "parte": "El error común",
+    "di": "Casi todas las parejas empiezan igual: se mudan, se entusiasman y compran el sillón o la mesa primero. Después descubren que la puerta del balcón choca o que no pueden pasar por detrás de la silla. Hoy invertimos el orden: primero el plano, después la tienda."
+   },
+   {
+    "min": "8–13",
+    "parte": "Medir bien",
+    "di": "No confíes solo en el plano comercial. Mide paredes de esquina a esquina, dónde abren las puertas, a qué altura están las ventanas y dónde quedaron los enchufes. Esos veinte minutos te ahorran errores que después cuestan meses mover."
+   },
+   {
+    "min": "13–19",
+    "parte": "Los pasos libres",
+    "di": "Antes de dibujar un solo mueble, traza los caminos por donde caminan todos los días. Deja al menos 90 cm en pasillos principales y 60 cm detrás de las sillas del comedor. Si el camino se ahorca, la casa se siente chica aunque esté vacía."
+   },
+   {
+    "min": "19–25",
+    "parte": "Muebles grandes",
+    "di": "En menos de 60 m² menos piezas grandes ordenan más que muchas piezas chiquitas. Un sillón proporcionado, una mesa extensible o redonda y un buen mueble de guardado hasta el techo despejan el piso y hacen respirar el ambiente."
+   },
+   {
+    "min": "25–30",
+    "parte": "Prueba en el piso",
+    "di": "Este truco es gratis y evita discusiones: marca el contorno del mueble en el piso con cinta de pintor y convive dos días con ese rectángulo. Si te chocas la rodilla al pasar por la noche, ese mueble no va ahí."
+   },
+   {
+    "min": "30–35",
+    "parte": "Luz por capas",
+    "di": "Una sola luz blanca en el centro del techo achata cualquier ambiente. Combina luz general cálida con una lámpara de pie junto al sillón y una puntual sobre la mesa. Separar escenas hace que el mismo living sirva para trabajar y descansar."
+   },
+   {
+    "min": "35–39",
+    "parte": "Plano real",
+    "di": "Miremos juntos un departamento de 48 m². En la versión inicial el sillón tapaba la ventana y la mesa quedaba pegada a la entrada. Girando la mesa hacia la luz y usando una biblioteca vertical ganaron paso libre y un rincón de trabajo."
+   },
+   {
+    "min": "39–42",
+    "parte": "Cómo seguimos",
+    "di": "Si prefieren hacerlo solos, con esta hoja y cinta de papel ya tienen todo para empezar este fin de semana. Si quieren que revisemos juntos su plano real y armemos la distribución a medida, abro agenda para llamadas de 25 minutos esta semana."
+   },
+   {
+    "min": "42–45",
+    "parte": "Preguntas",
+    "di": "Ahora abro el chat para responder dudas sobre sus departamentos. Escríbeme los metros aproximados y qué ambiente te está costando más resolver, y vamos uno por uno con medidas concretas."
+   }
+  ],
+  "laminas": [
+   {
+    "i": 0,
+    "k": "portada",
+    "t": "Distribuye tu depto sin errores",
+    "s": "@estudioarco · Clase en vivo",
+    "p": "Medidas prácticas para departamentos de menos de 60 m²"
+   },
+   {
+    "i": 1,
+    "k": "tachar",
+    "t": "Qué dejamos afuera",
+    "items": [
+     "Tirar paredes sin necesidad",
+     "Comprar muebles a ojo",
+     "Llenar cada esquina libre",
+     "Una sola luz fría arriba"
+    ]
+   },
+   {
+    "i": 2,
+    "k": "lista",
+    "t": "Lo que necesitas medir hoy",
+    "p": "Antes de mirar catálogos, anota cuatro datos en una hoja.",
+    "items": [
+     "Largo y ancho real de cada pared",
+     "Hacia dónde abre cada puerta y ventana",
+     "Ubicación de enchufes y llaves de luz",
+     "Ancho de ascensor y pasillo de entrada"
+    ]
+   },
+   {
+    "i": 3,
+    "k": "lista",
+    "t": "Tres medidas que salvan el living",
+    "p": "Úsalas como regla base en cualquier ambiente chico.",
+    "items": [
+     "90 cm libres en zonas de paso principal",
+     "45 cm entre sillón y mesa ratona",
+     "60 cm libres detrás de cada silla ocupada"
+    ]
+   },
+   {
+    "i": 4,
+    "k": "lista",
+    "t": "Menos piezas, mejor proporción",
+    "p": "Un mueble bien elegido ordena más que cuatro chicos.",
+    "items": [
+     "Sillón de profundidad contenida (85 a 90 cm)",
+     "Mesa redonda o extensible según el uso real",
+     "Guardado vertical que aproveche la altura"
+    ]
+   },
+   {
+    "i": 5,
+    "k": "paso",
+    "t": "La prueba de la cinta de papel",
+    "p": "Dibuja el mueble en el piso con cinta de pintor y camina alrededor dos días antes de comprarlo.",
+    "items": [
+     "Ves el tamaño real dentro de tu luz",
+     "Detectas choques con puertas o sillas",
+     "Deciden los dos sin imaginar medidas"
+    ]
+   },
+   {
+    "i": 6,
+    "k": "lista",
+    "t": "Luz en tres niveles",
+    "p": "La luz ordena zonas sin levantar tabiques.",
+    "items": [
+     "Luz general cálida para circular parejo",
+     "Luz puntual sobre mesa o escritorio",
+     "Luz baja de pie para descansar de noche"
+    ]
+   },
+   {
+    "i": 7,
+    "k": "lista",
+    "t": "Guardado que no encierra",
+    "p": "Cuando todo tiene lugar, el departamento parece más grande.",
+    "items": [
+     "Estantes cerrados abajo para ocultar cables y ruido visual",
+     "Muebles con patas finas que dejan ver el piso",
+     "Recibidor angosto de 25 cm para llaves y abrigos"
+    ]
+   },
+   {
+    "i": 8,
+    "k": "ejemplo",
+    "t": "Caso práctico: 48 m² en dos pasos",
+    "p": "Solo rotando la mesa y subiendo las cortinas al techo cambia todo el ambiente.",
+    "items": [
+     "Antes: sillón bloqueando salida al balcón",
+     "Cambio: sillón en pared larga y mesa redonda cerca de la cocina",
+     "Resultado: paso continuo y lugar para escritorio chico"
+    ]
+   },
+   {
+    "i": 9,
+    "k": "lista",
+    "t": "Tu fin de semana en 3 pasos",
+    "p": "Plan simple para avanzar sin apuro.",
+    "items": [
+     "Mide el living y marca los enchufes",
+     "Pega cinta en el piso para los dos muebles principales",
+     "Define qué pieza necesitas primero y cuál puede esperar"
+    ]
+   },
+   {
+    "i": 10,
+    "k": "cierre",
+    "t": "Si quieres revisar tu plano",
+    "p": "Escribe PLANO por mensaje para recibir la guía de medidas o agendar una llamada corta sin compromiso.",
+    "items": [
+     "Llamada de 25 minutos mirando tu plano real",
+     "Te digo con honestidad si te conviene la asesoría o hacerlo solos"
+    ]
+   }
+  ]
+ }
+]

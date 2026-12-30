@@ -1,0 +1,18 @@
+{
+  "marca": "cafe",
+  "fecha": "2027-01-11",
+  "formato": "carrusel",
+  "titulo": "Contestar mensajes a mano",
+  "gancho": "Si contestas todo a mano, pierdes ventas",
+  "ganchoTexto": "¿Contestas todo a mano?",
+  "cta": "Comenta HOJA",
+  "caption": "¿Contestas todo a mano? 👇\n\nLos números de este carrusel son de ejemplo: cambia cada uno por el tuyo.\n\nComenta HOJA y te paso la plantilla.",
+  "slides": [
+    {"t": "¿Contestas todo a mano?", "b": "Mide una semana antes de automatizar.", "v": {"t": "ui", "k": "chat", "titulo": "Mensajes", "d": [["ellos", "¿Sigue disponible?", ""], ["ellos", "¿Hola?", ""], ["yo", "Perdón, recién leo", ""]]}},
+    {"t": "Dónde se te va el tiempo", "b": "Anota cada respuesta y júntalas por tema.", "f": "Datos de ejemplo", "v": {"t": "barras", "eje": "Mensajes por semana", "d": [["Precio", 42, "42", true], ["Horario", 27, "27", false], ["Envío", 14, "14", false]]}},
+    {"t": "Una pregunta se repite", "b": "Empieza por la que más se repite.", "f": "Datos de ejemplo", "v": {"t": "numero", "n": "42", "txt": "personas preguntaron el precio"}},
+    {"t": "Escribe esa respuesta una vez", "b": "Con el precio, qué incluye y el siguiente paso.", "v": {"t": "lista", "d": ["El precio", "Qué incluye", "Qué hacer ahora"]}},
+    {"t": "Recién ahí automatiza", "b": "Una respuesta mala, automática, solo es mala más rápido.", "v": {"t": "ui", "k": "flujo", "sel": 0, "d": ["Medir", "Escribir", "Automatizar"]}},
+    {"t": "Comenta HOJA", "b": "Y te paso la plantilla para medir tu semana."}
+  ]
+}

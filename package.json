@@ -1,0 +1,15 @@
+{
+  "name": "agencia-de-contenido",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "nuevo": "node server.mjs --nuevo",
+    "carruseles": "node carruseles/hacer.mjs",
+    "revisar": "python revisor/revisar.py piezas/*.json",
+    "test": "node --test \"pruebas/*.test.mjs\" && python -m unittest discover -s revisor"
+  },
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}
