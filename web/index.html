@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Source+Serif+4:opsz,wght@8..60,500..700&display=swap">
 <script src="config.js"></script>
+<script src="idioma.js"></script>
 <script src="claude-local.js"></script>
 <script src="carruseles/marcas.js"></script>
 <script src="carruseles/pantallas.js"></script>
@@ -2107,7 +2108,7 @@ function vCalMes(){const base=S.mes||new Date(hoy().getFullYear(),hoy().getMonth
   return [h("div",{class:"top"},h("div",null,h("h1",null,base.toLocaleDateString("es-PE",{month:"long",year:"numeric"})),h("p",null,"Toca un día para abrir su semana, hora por hora.")),
       h("div",{class:"row"},h("button",{class:"btn","aria-label":"Mes anterior",onclick:()=>{S.mes=new Date(y,m-1,1);render()}},"←"),h("button",{class:"btn",onclick:()=>abrirSemana(iso(hoy()))},"Esta semana"),h("button",{class:"btn","aria-label":"Mes siguiente",onclick:()=>{S.mes=new Date(y,m+1,1);render()}},"→"))),
     filtroMarcas(),avisoCal([w]),
-    h("section",{class:"panel"},h("div",{class:"cal"},["L","M","M","J","V","S","D"].map(d=>h("div",{class:"dow"},d)),celdas),
+    h("section",{class:"panel"},h("div",{class:"cal"},(document.documentElement.lang==="en"?["M","T","W","T","F","S","S"]:["L","M","M","J","V","S","D"]).map(d=>h("div",{class:"dow"},d)),celdas),
       h("div",{class:"legend"},marcasVis().map(mm=>esHM(mm.k)?badge(mm.k):h("span",null,h("i",{class:"dot",style:`--c:var(--m-${mm.k})`}),mm.at)),h("span",null,"Punto: publicación · Raya: bloque del calendario"))),
     h("section",{class:"panel"},h("header",null,h("h2",null,"Publicaciones del mes"),h("span",{class:"muted small"},delMes.length)),
       fechas.length?fechas.map(fe=>h("div",{class:"group"},h("h3",null,h("span",null,fmtFecha(fe))),...delMes.filter(p=>p.fecha===fe).map(tarjeta))):h("div",{class:"empty"},"Nada programado este mes"))]}
@@ -3140,7 +3141,7 @@ function pAplazar(){
       ...filasAplazo(reg.movs,true))
   ];
 }
-function vAjustes(){return [h("div",{class:"top"},h("div",null,h("h1",null,"Configuración"),h("p",null,"La ingeniería detrás de la agencia: no la necesitas en tu día a día."))),
+function vAjustes(){return [h("button",{class:"chip",onclick:cambiarIdioma},"Español / English"),h("div",{class:"top"},h("div",null,h("h1",null,"Configuración"),h("p",null,"La ingeniería detrás de la agencia: no la necesitas en tu día a día."))),
   h("div",{class:"chips",role:"group","aria-label":"Sección"},SUBS.map(([k,l])=>h("button",{class:"chip","aria-pressed":S.sub===k?"true":"false",onclick:()=>{S.sub=k;render()}},l))),
   ...({aplazar:pAplazar,metodo:pMetodo,aplicar:pAplicar,equipo:pEquipo,recursos:pRecursos,banco:pBanco,outliers:pOutliers,referentes:pRefs,sueltas:pSueltas}[S.sub]||pEquipo)()]}
 function pRecursos(){const recs=RECURSOS.filter(r=>esVisible(r.marca));return [h("section",{class:"panel"},h("header",null,h("h2",null,"Recursos para las palabras"),h("span",{class:"muted small"},recs.length)),

@@ -1,0 +1,189 @@
+[
+ {
+  "id": "arco",
+  "usuario": "@estudioarco",
+  "pal": {
+   "bg": "#111C24",
+   "fg": "#F4F7FA",
+   "mut": "#A3B4C2",
+   "ac": "#FF8A5B",
+   "sup": "#192833",
+   "li": "#2D4252",
+   "tinta": "#1A120E"
+  },
+  "cuando": "Thursday 7:00 PM · Live (45 min)",
+  "titulo": "Lay out 50 m² without guesswork",
+  "promesa": "Walk away with a step-by-step plan to measure your apartment, place the big pieces, and pick lighting before spending a dime.",
+  "guion": [
+   {
+    "min": "0–3",
+    "parte": "Welcome",
+    "di": "Good evening and thanks for joining. Today we're covering how to lay out an apartment under 60 m² without buying furniture that gets in the way. If you have paper, a pencil, and a tape measure nearby, keep them handy so you can sketch your own floor plan as we go."
+   },
+   {
+    "min": "3–8",
+    "parte": "The common mistake",
+    "di": "Almost every couple starts the same way: you move in, get excited, and buy the sofa or dining table first. Then you realize the balcony door hits it or you can't squeeze behind a dining chair. Today we flip the order: floor plan first, furniture store second."
+   },
+   {
+    "min": "8–13",
+    "parte": "Measure properly",
+    "di": "Don't trust the brochure floor plan alone. Measure walls corner to corner, which way every door swings, window heights, and where the outlets landed. Those twenty minutes save you from mistakes that take months to undo."
+   },
+   {
+    "min": "13–19",
+    "parte": "Clear walkways",
+    "di": "Before you draw a single piece of furniture, trace the paths you walk every day. Leave at least 90 cm on main walkways and 60 cm behind dining chairs. When walkways feel pinched, a home feels cramped even when it's empty."
+   },
+   {
+    "min": "19–25",
+    "parte": "Big pieces",
+    "di": "Under 60 m², fewer well-sized pieces look calmer than lots of tiny ones. A right-sized sofa, a round or extendable table, and one floor-to-ceiling storage unit open up the floor and let the room breathe."
+   },
+   {
+    "min": "25–30",
+    "parte": "Floor tape test",
+    "di": "This trick is free and saves arguments: tape out the furniture footprint on the floor with painter's tape and live with that rectangle for two days. If you clip your knee walking past at night, that piece doesn't belong there."
+   },
+   {
+    "min": "30–35",
+    "parte": "Layered lighting",
+    "di": "One bright white ceiling fixture flattens any room. Pair warm overhead light with a floor lamp by the sofa and a task light over the table. Separate lighting zones let the same living room handle both work and downtime."
+   },
+   {
+    "min": "35–39",
+    "parte": "Real floor plan",
+    "di": "Let's look at a 48 m² apartment together. In the original layout, the sofa blocked the window and the table sat right by the entry. Rotating the table toward the light and adding a vertical bookcase opened up the walkway and carved out a desk corner."
+   },
+   {
+    "min": "39–42",
+    "parte": "Next steps",
+    "di": "If you'd rather DIY it, this checklist and a roll of painter's tape are all you need to start this weekend. If you want us to review your actual floor plan together and map out a custom layout, I'm opening 25-minute calls this week."
+   },
+   {
+    "min": "42–45",
+    "parte": "Q&A",
+    "di": "I'm opening the chat now for questions about your apartments. Drop your rough square meters and which room is giving you the hardest time, and we'll go through them one by one with real numbers."
+   }
+  ],
+  "laminas": [
+   {
+    "i": 0,
+    "k": "portada",
+    "t": "Lay out your space right",
+    "s": "@estudioarco · Live class",
+    "p": "Practical measurements for apartments under 60 m²"
+   },
+   {
+    "i": 1,
+    "k": "tachar",
+    "t": "What we're skipping",
+    "items": [
+     "Knocking down walls you don't need to move",
+     "Eyeballing furniture in the store",
+     "Filling every empty corner",
+     "One harsh cool overhead light"
+    ]
+   },
+   {
+    "i": 2,
+    "k": "lista",
+    "t": "What to measure today",
+    "p": "Before browsing catalogs, jot down four things on one sheet.",
+    "items": [
+     "True length and width of every wall",
+     "Which way every door and window opens",
+     "Where outlets and light switches sit",
+     "Elevator and entry-hallway width"
+    ]
+   },
+   {
+    "i": 3,
+    "k": "lista",
+    "t": "Three numbers that save a living room",
+    "p": "Use these as your baseline in any compact room.",
+    "items": [
+     "90 cm clear on main walkways",
+     "45 cm between sofa and coffee table",
+     "60 cm clear behind every pulled-out chair"
+    ]
+   },
+   {
+    "i": 4,
+    "k": "lista",
+    "t": "Fewer pieces, better scale",
+    "p": "One well-chosen piece calms a room more than four small ones.",
+    "items": [
+     "Moderate-depth sofa (85 to 90 cm)",
+     "Round or extendable table matched to real use",
+     "Vertical storage that uses wall height"
+    ]
+   },
+   {
+    "i": 5,
+    "k": "paso",
+    "t": "The painter's tape test",
+    "p": "Tape the furniture footprint on the floor and walk around it for two days before buying.",
+    "items": [
+     "You see the true scale in your own light",
+     "You catch door and chair collisions early",
+     "You both decide without guessing dimensions"
+    ]
+   },
+   {
+    "i": 6,
+    "k": "lista",
+    "t": "Lighting in three layers",
+    "p": "Light defines zones without building partitions.",
+    "items": [
+     "Warm ambient light for even movement",
+     "Task light over the dining table or desk",
+     "Low floor lamp for winding down at night"
+    ]
+   },
+   {
+    "i": 7,
+    "k": "lista",
+    "t": "Storage that doesn't crowd",
+    "p": "When everything has a home, the apartment feels bigger.",
+    "items": [
+     "Closed lower cabinets to hide cords and visual clutter",
+     "Slim-legged pieces that keep the floor visible",
+     "Narrow 25 cm entry console for keys and coats"
+    ]
+   },
+   {
+    "i": 8,
+    "k": "ejemplo",
+    "t": "Case study: 48 m² in two moves",
+    "p": "Just rotating the table and hanging curtains at ceiling height shifts the whole room.",
+    "items": [
+     "Before: sofa blocking the balcony door",
+     "Change: sofa on the long wall, round table near the kitchen",
+     "Result: clear walkway plus room for a compact desk"
+    ]
+   },
+   {
+    "i": 9,
+    "k": "lista",
+    "t": "Your 3-step weekend plan",
+    "p": "A simple way to make progress without rushing.",
+    "items": [
+     "Measure the living room and mark every outlet",
+     "Tape out your two biggest pieces on the floor",
+     "Pick which piece comes first and what can wait"
+    ]
+   },
+   {
+    "i": 10,
+    "k": "cierre",
+    "t": "Want to review your floor plan?",
+    "p": "DM PLAN to get the sizing checklist or book a short no-pressure call.",
+    "items": [
+     "25-minute call looking at your actual floor plan",
+     "I'll tell you honestly whether consulting makes sense or if you're better off DIYing it"
+    ]
+   }
+  ]
+ }
+]

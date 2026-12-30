@@ -1,0 +1,668 @@
+{
+ "principio": "The call exists to help the couple decide clearly whether working together makes sense right now. If it doesn't fit their space, timeline, or budget, say so calmly and end on great terms.",
+ "notaFuentes": "Made-up example for the demo.",
+ "marcas": {
+  "arco": {
+   "slug": "arco",
+   "apertura": {
+    "duracion": "3–5 min",
+    "pasos": [
+     {
+      "t": "Greet",
+      "dice": "Hi, great to see you both. Can you hear and see me okay on your end?",
+      "nota": "Lowers initial tension and checks audio without rushing."
+     },
+     {
+      "t": "Connect",
+      "dice": "I saw you're moving into a smaller apartment soon. How are you holding up with the boxes and the excitement?",
+      "nota": "Meets the couple in their actual moment before talking shop."
+     },
+     {
+      "t": "Set the agenda",
+      "dice": "The goal for these 25 minutes is to look at what you want to solve in the apartment and see whether the way I work fits.",
+      "nota": "Takes away the fear of a pushy sales pitch."
+     },
+     {
+      "t": "Normalize a no",
+      "dice": "If it feels like a match at the end, I'll walk you through how the process works; if you'd rather handle it yourselves, you'll still leave with two solid ideas.",
+      "nota": "Makes it safe to be honest about doubts and budget."
+     },
+     {
+      "t": "Ask for context",
+      "dice": "Want to tell me what feels hardest to figure out about the space right now?",
+      "nota": "Opens the floor and invites both partners to chime in."
+     }
+    ],
+    "respuestas": [
+     {
+      "si": "We just wanted to know the price",
+      "tu": "Of course—I'll share it right away with zero mystery. First let me hear which rooms you want to tackle so I don't toss out a random number."
+     },
+     {
+      "si": "We don't have the keys yet",
+      "tu": "That's actually the best time to think through the floor plan without rushing. Tell me what you have so far—a brochure plan or photos from the tour?"
+     },
+     {
+      "si": "My partner couldn't make the call",
+      "tu": "No problem at all. We'll use this time to map out options, and I'll send you a clean one-page recap so you two can talk it over calmly at home."
+     }
+    ],
+    "puente": "With what you just shared, let me ask a few quick questions to get a clear picture of the space."
+   },
+   "ofertaVenta": "Under-60 m² layout design",
+   "fk": "arco",
+   "nombre": "Estudio Arco",
+   "titulo": "@estudioarco",
+   "tipo": "B2C",
+   "oferta": "Floor plan layout, furniture list, and lighting guide",
+   "ticket": "USD 450 (example)",
+   "dificultad": "Low-medium",
+   "dificultadNota": "They decide as a couple; they need to see how it applies to their own floor plan before committing.",
+   "dificultadFuente": "Demo benchmark criterion",
+   "reglaRoja": null,
+   "cliente": "Couples moving into an apartment under 60 m², buying or renting together for the first time, who want to avoid pricey mistakes on oversized furniture, scarce storage, or harsh lighting.",
+   "dolor": "Fear of buying a sofa or table that chokes the living room, friction over clashing styles, and the feeling that nothing fits comfortably in tight square footage.",
+   "dolorFuente": "Typical demo profile scenarios",
+   "preguntas": [
+    {
+     "n": 1,
+     "bloque": "Current space",
+     "texto": "How many square meters is the apartment, and which rooms feel trickiest to lay out right now?",
+     "porque": "Pins down real scope before suggesting anything.",
+     "fuente": "Basic floor plan diagnosis"
+    },
+    {
+     "n": 2,
+     "bloque": "Daily routine",
+     "texto": "Do either of you work from home a few days a week, or host people for dinner often?",
+     "porque": "Clarifies whether the living room needs a desk and an extendable table.",
+     "fuente": "Couple's real routine"
+    },
+    {
+     "n": 3,
+     "bloque": "What you already own",
+     "texto": "Which pieces are definitely coming with you from your last place, and what haven't you bought yet?",
+     "porque": "Prevents designing a plan that forces them to toss good furniture.",
+     "fuente": "Budget care"
+    },
+    {
+     "n": 4,
+     "bloque": "Storage",
+     "texto": "What everyday items don't have a home yet and always end up piled on the table?",
+     "porque": "Uncovers real closed-storage needs.",
+     "fuente": "Everyday order"
+    },
+    {
+     "n": 5,
+     "bloque": "Couple alignment",
+     "texto": "Where do you two already agree on how you want the place to feel, and where are you still unsure?",
+     "porque": "Surfaces different tastes early so the design blends both.",
+     "fuente": "Shared decision"
+    },
+    {
+     "n": 6,
+     "bloque": "Real budget",
+     "texto": "Beyond design, how much do you plan to put toward furniture and lighting over the next few months?",
+     "porque": "Keeps recommendations realistic and frustration-free.",
+     "fuente": "Practical feasibility"
+    },
+    {
+     "n": 7,
+     "bloque": "Timeline",
+     "texto": "By when do you want the essentials sorted, and what can wait for phase two?",
+     "porque": "Sets priorities without manufacturing urgency.",
+     "fuente": "Honest planning"
+    },
+    {
+     "n": 8,
+     "bloque": "Decision criteria",
+     "texto": "What would you need to see from my work to feel confident deciding whether to move forward?",
+     "porque": "Brings real doubts out in the open without forcing an instant yes.",
+     "fuente": "Process transparency"
+    }
+   ],
+   "ajustesTacticos": [
+    {
+     "titulo": "Screen-share their floor plan",
+     "texto": "If they sent the plan ahead of time, pull it up for five minutes and point out two concrete walkway or lighting notes. Seeing their own place on screen builds more clarity than any pitch.",
+     "fuente": "Studio practice",
+     "v2": true
+    },
+    {
+     "titulo": "Give both partners equal airtime",
+     "texto": "If one person does most of the talking, bring the other in with a direct question about their favorite corner or routine. A rushed one-sided yes stalls later.",
+     "fuente": "Couple dynamics",
+     "v2": true
+    },
+    {
+     "titulo": "Send a written recap after the call",
+     "texto": "Within two hours, send a short message with scope, price, timeline, and deliverables so they can review it calmly without relying on memory.",
+     "fuente": "Post-call clarity",
+     "v2": true
+    }
+   ],
+   "objeciones": [
+    {
+     "n": 1,
+     "objecion": "We need to talk it over together",
+     "respuesta": "That's the smartest move. I'll send over a one-page summary with everything included and the price so you can look it over calmly. Would it help if I check in Thursday to see what you decided, zero pressure?",
+     "porque": "Respects their time as a couple and sets a clear follow-up.",
+     "fuente": "Respect for shared decisions"
+    },
+    {
+     "n": 2,
+     "objecion": "It's a bit over our budget right now",
+     "respuesta": "Thanks for being upfront. If the big spend right now is the move itself, stretching thin isn't worth it. We could look at just the single-room layout session, or you can use the free sizing guide and reach back out once you're ready to furnish.",
+     "porque": "Protects the long-term relationship and avoids adding money stress to a fresh move.",
+     "fuente": "Ethical zero-pressure selling",
+     "v2": true
+    },
+    {
+     "n": 3,
+     "objecion": "We're renting, so we're not sure it's worth it",
+     "respuesta": "Because you're renting, we design with zero permanent renovations: furniture you take to your next place, plug-in lighting, and modular storage. Your money stays in pieces you own, not the landlord's walls.",
+     "porque": "Separates good layout from permanent remodeling.",
+     "fuente": "Practical rental mindset"
+    },
+    {
+     "n": 4,
+     "objecion": "We already bought the sofa and dining table",
+     "respuesta": "Great—we start from those exact measurements and arrange everything else around them. The job is sorting flow, storage, and light so what you already own looks better and nothing feels wasted.",
+     "porque": "Removes the fear of having to ditch recent purchases.",
+     "fuente": "Working with existing furniture",
+     "v2": true
+    },
+    {
+     "n": 5,
+     "objecion": "We want to buy furniture bit by bit",
+     "respuesta": "That's actually the best way to furnish. Having the full floor plan up front lets you buy one piece a month knowing that when the last piece arrives, every size and tone will click.",
+     "porque": "Shows that the plan makes phased shopping effortless.",
+     "fuente": "Phased process"
+    },
+    {
+     "n": 6,
+     "objecion": "We're worried it'll feel cold or like a showroom",
+     "respuesta": "Before proposing a thing, we look at photos of things you already love and how you spend your Sundays. The layout has to fit your books, plants, and routines—not look like a hotel lobby.",
+     "porque": "Reassures them the design is built around their real life.",
+     "fuente": "Livable design standard",
+     "v2": true
+    }
+   ],
+   "noDecir": [
+    {
+     "texto": "This price only holds if you book before we hang up; tomorrow it goes up and the spot closes.",
+     "fuente": "Never use fake urgency or pressure an on-the-spot decision."
+    },
+    {
+     "texto": "With this design I guarantee your apartment will sell for way more.",
+     "fuente": "Never promise financial returns you can't guarantee."
+    },
+    {
+     "texto": "If you don't hire us today you're going to waste money on bad furniture.",
+     "fuente": "Never use fear as a sales lever."
+    },
+    {
+     "texto": "You don't need to check with your partner—they're going to love it.",
+     "fuente": "Always respect that home decisions belong to both people."
+    }
+   ],
+   "duracion": {
+    "tiempo": "25–30 min",
+    "minMax": 30,
+    "computadora": "Recommended",
+    "porque": "A bigger screen makes the floor plan and measurement references easy to read. Under 30 minutes is plenty to diagnose, answer questions, and explain the offer without dragging on.",
+    "fuente": "Practical studio call format"
+   },
+   "calcom": [
+    {
+     "n": 1,
+     "pregunta": "Roughly how many m² is the apartment?",
+     "detalle": "Ballpark is fine, no decimals needed.",
+     "porque": "Confirms it fits the under-60 m² focus.",
+     "fuente": "Scope filter"
+    },
+    {
+     "n": 2,
+     "pregunta": "Which room do you want to tackle first, and what's the main bottleneck?",
+     "detalle": "For example: tight living-dining flow or not enough bedroom storage.",
+     "porque": "Lets you show up to the call with two tailored ideas ready.",
+     "fuente": ""
+    },
+    {
+     "n": 3,
+     "pregunta": "Do you have a floor plan or photos we can look at together?",
+     "detalle": "A hand sketch or listing screenshot works great.",
+     "porque": "Makes the conversation concrete from minute one.",
+     "fuente": "Visual prep"
+    },
+    {
+     "n": 4,
+     "pregunta": "Will you both be on the call, or should I prep a recap to review together later?",
+     "detalle": "Helps us make the best use of our 25 minutes.",
+     "porque": "Prevents end-of-call surprises and respects everyone's time.",
+     "fuente": "Thoughtful call pacing"
+    }
+   ]
+  }
+ },
+ "general": {
+  "apertura": {
+   "titulo": "How to open without awkwardness",
+   "intro": "The first five minutes decide whether the other person feels like they're in a helpful conversation or a sales interrogation. A good opening means greeting them calmly, thanking them for their time, laying out clear ground rules, and confirming that saying no is completely fine. When you remove the pressure up front, people tell you the truth about their situation, doubts, and budget—so both sides can make a better call.",
+   "partes": [
+    {
+     "t": "Short greeting and tech check",
+     "que": "Greet them by name, smile naturally, and confirm audio and video before diving into the project.",
+     "porque": "Clears tech hiccups fast so nobody has to repeat themselves awkwardly.",
+     "fuente": "Demo guide"
+    },
+    {
+     "t": "Brief real-world context",
+     "que": "Reference one detail from their booking form to show you actually read their note before hopping on.",
+     "porque": "Signals genuine attention and avoids asking repeat questions.",
+     "fuente": "Pre-call prep"
+    },
+    {
+     "t": "Transparent call agenda",
+     "que": "Explain in two sentences how you'll spend the time: first listen to their situation, then answer questions and see if working together makes sense.",
+     "porque": "Gives the call structure and eases first-time nerves.",
+     "fuente": "Clear structure"
+    },
+    {
+     "t": "Explicit permission to say no",
+     "que": "Say casually that if the timing or service isn't right, you'll both say so openly and part on great terms.",
+     "porque": "Drops defenses and leads to much more honest answers.",
+     "fuente": "Honest consultative selling"
+    },
+    {
+     "t": "Time check",
+     "que": "Confirm they still have the full 25 to 30 minutes so you aren't rushing the ending.",
+     "porque": "Avoids abrupt cutoffs right when the real questions come up.",
+     "fuente": "Schedule respect"
+    },
+    {
+     "t": "First open question",
+     "que": "Invite them to share in their own words what they want to achieve and what's held them back so far.",
+     "porque": "Hands them the mic and reveals their true priorities.",
+     "fuente": "Active listening"
+    }
+   ],
+   "errores": [
+    {
+     "mal": "Opening with a five-minute resume monologue",
+     "bien": "Listen to their situation first and share only the piece of your experience that helps today."
+    },
+    {
+     "mal": "Hiding the price until the final second",
+     "bien": "Answer clearly as soon as they ask and explain what's included."
+    },
+    {
+     "mal": "Talking more than the client",
+     "bien": "Leave brief pauses so they can finish a thought without being interrupted."
+    },
+    {
+     "mal": "Promising outcomes that depend on others",
+     "bien": "Spell out what depends on your work and what needs their input."
+    },
+    {
+     "mal": "Forcing an answer before hanging up",
+     "bien": "Agree on a specific day to check back if they want to talk it over at home."
+    }
+   ],
+   "fuente": "Honest conversation best practices written as a demo example."
+  },
+  "resumenVenta": "Listen first, confirm you can genuinely help, explain scope and price plainly, and respect their decision timeline.",
+  "despuesPago": "Send a same-day welcome note with delivery dates, a short checklist of what they need to send (plan, photos, or measurements), and one clear messaging channel so everything stays organized.",
+  "secciones": [
+   {
+    "titulo": "Pre-call preparation",
+    "resumen": "Five minutes beforehand is enough to stop winging it and show respect for their time.",
+    "items": [
+     {
+      "sub": "Read the booking form",
+      "texto": "Scan their answers five minutes early and jot down two specific questions about their space. Asking something they already typed feels robotic and erodes trust from minute one.",
+      "fuente": "Basic attentiveness"
+     },
+     {
+      "sub": "Keep examples handy",
+      "texto": "Have one clean file ready showing your process, timeline, and a real deliverable example (with permission or anonymized). Showing what the finished work looks like clears up doubts faster than abstract talk.",
+      "fuente": "On-screen clarity",
+      "v2": true
+     },
+     {
+      "sub": "Check setup and lighting",
+      "texto": "Mute noisy notifications, silence your phone, and face a light source. A calm, distraction-free call reflects the same order you promise in your work.",
+      "fuente": "Environment care"
+     },
+     {
+      "sub": "Open a notes sheet",
+      "texto": "Keep a notebook or doc open to capture their exact words: dimensions, dates, doubts, and budget. Mirroring their words when you recap proves you really listened.",
+      "fuente": "Documented listening"
+     }
+    ]
+   },
+   {
+    "titulo": "Asking questions that help them think",
+    "resumen": "Good questions don't corner someone into an answer—they help the client organize what they need.",
+    "items": [
+     {
+      "sub": "One question at a time",
+      "texto": "Skip stacking three questions in one breath—people only answer the last one and the important part gets lost. Ask one short question, pause a few seconds, and let them think.",
+      "fuente": "Conversation pacing",
+      "v2": true
+     },
+     {
+      "sub": "Ask for concrete moments",
+      "texto": "When someone says a room feels cramped or chaotic, ask what happened the last time they had friends over or cooked dinner. Specifics unlock real solutions instead of generic advice.",
+      "fuente": "Practical diagnosis"
+     },
+     {
+      "sub": "Separate wants from priorities",
+      "texto": "Ask what has to be solved this month and what can wait six months. That eases the pressure of fixing everything at once and prevents unrealistic budgets.",
+      "fuente": "Priority order"
+     },
+     {
+      "sub": "Ask what they already tried",
+      "texto": "Find out what they've tested on their own and why it fell short. It stops you from pitching ideas they already ruled out and shows what they care about.",
+      "fuente": "Learning from history",
+      "v2": true
+     },
+     {
+      "sub": "Normalize the budget talk",
+      "texto": "Treat budget like any other technical input, right alongside square meters. Never judge the number—use it to tell them honestly what scope fits and what doesn't.",
+      "fuente": "Financial transparency"
+     },
+     {
+      "sub": "Confirm who's involved",
+      "texto": "Ask who else lives in the space or shares the decision. Bringing that perspective in early prevents last-minute U-turns.",
+      "fuente": "Shared decisions"
+     },
+     {
+      "sub": "Recap before pitching",
+      "texto": "Before describing your offer, summarize what you heard in three bullets and ask if you missed anything. If they tweak one detail there, your proposal lands ten times sharper.",
+      "fuente": "Listening check",
+      "v2": true
+     },
+     {
+      "sub": "Surface real constraints",
+      "texto": "Ask about building rules, lease terms, or delivery lead times. Catching limits early prevents promising plans that can't be pulled off.",
+      "fuente": "Real-world feasibility"
+     },
+     {
+      "sub": "Ask what could hold them back",
+      "texto": "Don't shy away from asking if any part of the process feels daunting or unclear. Doubts named early get talked through cleanly; unspoken ones stall the project later.",
+      "fuente": "Operational honesty"
+     },
+     {
+      "sub": "Skip trap questions",
+      "texto": "Never ask leading questions engineered to force an automatic yes. The moment someone smells a tactic, trust disappears—even if they need your help.",
+      "fuente": "Respectful tone"
+     },
+     {
+      "sub": "Close the diagnosis honestly",
+      "texto": "Say plainly whether you can help or if another path fits better. Turning away a mismatch builds more reputation than forcing a bad-fit project.",
+      "fuente": "Professional judgment",
+      "v2": true
+     }
+    ]
+   },
+   {
+    "titulo": "Presenting the offer without overwhelming",
+    "resumen": "Share only what connects to what they just told you, in clear steps and plain English.",
+    "items": [
+     {
+      "sub": "Tie it to their case",
+      "texto": "Link each part of the service directly to something they mentioned—like how the layout fixes dining-room flow and everyday storage.",
+      "fuente": "Tailored proposal"
+     },
+     {
+      "sub": "Spell out deliverables",
+      "texto": "Name tangible outputs: dimensioned floor plan, furniture sizing list, lighting guide, and two revision rounds.",
+      "fuente": "Verifiable scope",
+      "v2": true
+     },
+     {
+      "sub": "Clarify what's excluded",
+      "texto": "Stating what's out of scope—like construction oversight or in-store shopping—prevents friction mid-project and builds credibility.",
+      "fuente": "Clear boundaries"
+     },
+     {
+      "sub": "State the price cleanly",
+      "texto": "Give the full price, payment options, and timeline in one crisp sentence, then pause so they can ask whatever they need.",
+      "fuente": "Direct communication"
+     }
+    ]
+   },
+   {
+    "titulo": "Handling doubts and hesitations honestly",
+    "resumen": "An objection isn't an attack—it's missing information someone needs to decide calmly.",
+    "items": [
+     {
+      "sub": "Validate before answering",
+      "texto": "Acknowledge that the question makes sense before sharing your take. When people feel heard, their guard drops and they actually listen.",
+      "fuente": "Basic empathy"
+     },
+     {
+      "sub": "Separate real doubt from bad timing",
+      "texto": "Ask whether the hurdle is scope, price, or timing. If it's genuinely bad timing, don't push—leave the door open warmly.",
+      "fuente": "Honest read",
+      "v2": true
+     },
+     {
+      "sub": "Offer right-sized alternatives",
+      "texto": "If the full package is too much right now, offer a smaller scoped option or a free resource they can use today without cutting corners.",
+      "fuente": "Real options"
+     },
+     {
+      "sub": "Take a no gracefully",
+      "texto": "Thank them for being direct, still share the helpful tip you promised, and end warmly. Plenty of future clients come from calls that ended with respect.",
+      "fuente": "Long-term relationship"
+     }
+    ]
+   },
+   {
+    "titulo": "Clean close and next steps",
+    "resumen": "Every call should end with one concrete next step both sides agreed on.",
+    "items": [
+     {
+      "sub": "Check real interest",
+      "texto": "Ask how it feels and whether they want to move ahead or take a couple of days to look it over calmly.",
+      "fuente": "Unhurried close"
+     },
+     {
+      "sub": "Short written summary",
+      "texto": "Send a tidy message with scope, target dates, and price so there are zero loose ends.",
+      "fuente": "Clear documentation",
+      "v2": true
+     },
+     {
+      "sub": "Exact follow-up day",
+      "texto": "Agree on the day you'll check in if they're thinking it over—so you neither chase nor ghost.",
+      "fuente": "Agreed follow-up"
+     },
+     {
+      "sub": "Log notes right away",
+      "texto": "Jot down two lines after hanging up: what they wanted, what gave them pause, and when to follow up.",
+      "fuente": "Internal order"
+     }
+    ]
+   },
+   {
+    "titulo": "Respectful follow-up without chasing",
+    "resumen": "Good follow-up supports a decision and knows when to close the loop.",
+    "items": [
+     {
+      "sub": "Helpful first message",
+      "texto": "On the agreed day, ask if any questions came up about the recap or the measurements you discussed.",
+      "fuente": "Kind follow-up"
+     },
+     {
+      "sub": "Add one concrete detail",
+      "texto": "If you remember a helpful tip for their layout, share it with no strings attached in that message.",
+      "fuente": "Genuine value",
+      "v2": true
+     },
+     {
+      "sub": "Two reminders max",
+      "texto": "If there's no reply after two spaced-out messages, send a warm sign-off letting them know you won't keep pinging.",
+      "fuente": "Respectful limit"
+     },
+     {
+      "sub": "Leave the door open",
+      "texto": "Remind them they can reach back out whenever the project picks up again, zero awkwardness.",
+      "fuente": "Human touch"
+     }
+    ]
+   },
+   {
+    "titulo": "When to say no yourself",
+    "resumen": "Being selective about who you work with protects your time and leads to better client outcomes.",
+    "items": [
+     {
+      "sub": "Out-of-scope expectations",
+      "texto": "If they need structural remodeling or impossible deadlines, say so on call one and point them toward the right specialist.",
+      "fuente": "Technical honesty"
+     },
+     {
+      "sub": "No budget left to execute",
+      "texto": "If paying for design leaves them unable to buy basic pieces, suggest waiting and hand them the free guide while they save.",
+      "fuente": "Client care",
+      "v2": true
+     },
+     {
+      "sub": "No internal alignment yet",
+      "texto": "If it's obvious on the call they aren't sure whether they're moving or what they want, suggest pausing until they're clear.",
+      "fuente": "Project readiness"
+     },
+     {
+      "sub": "Values or respect mismatch",
+      "texto": "If mutual respect isn't there from the start, decline politely before committing weeks of work.",
+      "fuente": "Healthy boundaries"
+     }
+    ]
+   },
+   {
+    "titulo": "Continuous improvement after each call",
+    "resumen": "Spending five minutes reviewing what worked beats memorizing rigid scripts.",
+    "items": [
+     {
+      "sub": "Log repeat questions",
+      "texto": "If three people ask the same thing, turn it into a carousel or add it to your pre-call sheet.",
+      "fuente": "Content bridge"
+     },
+     {
+      "sub": "Spot where you rushed",
+      "texto": "Notice where you over-explained or talked over a pause that could have surfaced key context.",
+      "fuente": "Simple self-review",
+      "v2": true
+     },
+     {
+      "sub": "Tighten the written recap",
+      "texto": "Simplify your proposal every time a line causes confusion around timelines or deliverables.",
+      "fuente": "Progressive clarity"
+     },
+     {
+      "sub": "Use the scorecard",
+      "texto": "Score one call a week with the rubric below to see real progress without obsessing.",
+      "fuente": "Improvement habit"
+     }
+    ]
+   }
+  ]
+ },
+ "scorecard": {
+  "intro": "A simple rubric to review a call right after hanging up and check whether you helped them decide clearly, with zero pressure and real listening.",
+  "fuente": "Internal demo self-review tool.",
+  "criterios": [
+   {
+    "key": "preparacion",
+    "n": 1,
+    "titulo": "Pre-call prep",
+    "que": "You read their booking answers and brought two concrete questions about their space.",
+    "max": 10,
+    "fuente": "Order before joining"
+   },
+   {
+    "key": "escucha",
+    "n": 2,
+    "titulo": "Real listening",
+    "que": "You talked less than the client and gave both partners unhurried space to weigh in.",
+    "max": 15,
+    "fuente": "Client in the lead"
+   },
+   {
+    "key": "apertura",
+    "n": 3,
+    "titulo": "Tension-free opening",
+    "que": "You laid out the call plan and gave explicit permission to say no if it's not a fit.",
+    "max": 10,
+    "fuente": "Transparent start"
+   },
+   {
+    "key": "diagnostico",
+    "n": 4,
+    "titulo": "Clear diagnosis",
+    "que": "You understood square footage, routine, existing furniture, timeline, and budget before pitching.",
+    "max": 15,
+    "fuente": "Useful questions"
+   },
+   {
+    "key": "resumen",
+    "n": 5,
+    "titulo": "Validated recap",
+    "que": "You summed up what you heard in a few lines and confirmed nothing key was missed.",
+    "max": 10,
+    "fuente": "Mutual confirmation"
+   },
+   {
+    "key": "propuesta",
+    "n": 6,
+    "titulo": "Simple offer",
+    "que": "You laid out deliverables, limits, timeline, and price in plain language tied to their space.",
+    "max": 15,
+    "fuente": "Offer clarity"
+   },
+   {
+    "key": "etica",
+    "n": 7,
+    "titulo": "Zero pressure",
+    "que": "No fake urgency, no hype promises, and no pushing them to decide without thinking it through.",
+    "max": 15,
+    "fuente": "Core demo rule"
+   },
+   {
+    "key": "cierre",
+    "n": 8,
+    "titulo": "Clear next step",
+    "que": "You agreed on sending the recap and locked in the exact follow-up day or warm sign-off.",
+    "max": 10,
+    "fuente": "Organized follow-up"
+   }
+  ],
+  "bandas": [
+   {
+    "cls": "hi",
+    "rango": "85–100",
+    "texto": "Clear, calm, helpful conversation: the other person has everything they need to decide well.",
+    "fuente": "Demo benchmark"
+   },
+   {
+    "cls": "mid",
+    "rango": "65–84",
+    "texto": "Solid foundation—just tighten one specific piece like listening space or closing clarity.",
+    "fuente": ""
+   },
+   {
+    "cls": "lo",
+    "rango": "0–64",
+    "texto": "Talked too much or skipped diagnosis before pitching; revisit the opening and discovery questions.",
+    "fuente": ""
+   }
+  ],
+  "reflexion": [
+   "Which question helped them see their own space most clearly?",
+   "Where could I have paused five seconds longer before jumping in?",
+   "Which repeat doubt should turn into a carousel this week?"
+  ]
+ }
+}

@@ -11,6 +11,9 @@ class Reglas(unittest.TestCase):
     def fallas(self, **cambios):
         return ' | '.join(revisar({**json.loads(json.dumps(BIEN)), **cambios}, R)[0])
 
+    def test_ingles(self):
+        self.assertIn('missing cta', revisar({**BIEN, 'cta':''}, R, 'en')[0])
+
     def test_el_ejemplo_pasa(self):
         self.assertEqual(self.fallas(), '')
 

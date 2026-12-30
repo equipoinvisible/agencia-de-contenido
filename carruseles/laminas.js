@@ -3,7 +3,7 @@
    Cada lámina: {t, b, f, v}. v es el dibujo o el gráfico; si falta, se elige una foto por el tema. */
 globalThis.Laminas=(()=>{
 const W=1080,H=1350,X=76,MW=W-2*X;
-const M=globalThis.MARCAS;if(!M)throw Error("Falta marcas.js");
+const ingles=globalThis.document?.documentElement.lang==="en";const M=globalThis.MARCAS;if(!M)throw Error(ingles?"Missing marcas.js":"Falta marcas.js");
 const FT="'Bricolage Grotesque','Archivo Narrow',sans-serif",FS="'Source Serif 4',Georgia,serif";
 const f=(px,peso=800,fam=FT)=>`${peso} ${Math.round(px)}px ${fam}`;
 const mezcla=(a,b,q)=>{const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16)),A=h(a),B=h(b);return"#"+A.map((v,i)=>Math.round(v*(1-q)+B[i]*q).toString(16).padStart(2,"0")).join("")};
@@ -164,7 +164,7 @@ tabla(c,m,v,y0,y1){const n=v.d.length,h=Math.min(118,(y1-y0)/n);c.strokeStyle=m.
 lista(c,m,v,y0,y1){const n=v.d.length,h=Math.min(196,(y1-y0)/n);const op={max:58,min:26,mw:MW-126,mh:h-20,peso:600,lh:1.1},tam=Math.min(...v.d.map(q=>bloque(c,q,op).px));v.d.forEach((q,i)=>{const y=y0+i*h;c.fillStyle=m.c;c.strokeStyle=m.t;c.lineWidth=5;c.beginPath();c.arc(X+44,y+h/2,43,0,7);c.fill();c.stroke();una(c,v.x||String(i+1),X+44,y+h/2+18,52,800,m.t,"center");const b=bloque(c,q,{...op,max:tam,min:tam});poner(c,b,X+120,y+(h-b.h)/2+2,m.t)})},
 /* Varios rangos sobre la misma escala. */
 rangos(c,m,v,y0,y1){const n=v.d.length,ej=90,h=(y1-y0-ej)/n,gr=Math.min(110,h*.42),px=q=>X+(q-v.min)/(v.max-v.min)*MW;c.strokeStyle=mezcla(m.p,m.t,.2);c.lineWidth=2;const k=v.marcas||[v.min,(v.min+v.max)/2,v.max];for(const q of k){c.beginPath();c.moveTo(px(q),y0);c.lineTo(px(q),y1-ej+10);c.stroke();una(c,miles(q),px(q),y1-ej+48,30,600,m.t,q===v.min?"left":q===v.max?"right":"center")}if(v.txt)una(c,v.txt,X,y1-2,28,500,m.t,"left",FT,MW);
-  v.d.forEach((q,i)=>{const y=y0+i*h+h*.36,on=q[4]!==false;una(c,q[0],X,y-18,36,600,m.t,"left",FT,MW-330);una(c,q[3]||miles(q[1])+" a "+miles(q[2]),W-X,y-16,46,800,m.t,"right");c.fillStyle=mezcla(m.p,m.t,.07);c.fillRect(X,y,MW,gr);c.fillStyle=on?m.c:mezcla(m.p,m.t,.3);c.fillRect(px(q[1]),y,px(q[2])-px(q[1]),gr);c.strokeStyle=m.t;c.lineWidth=4;c.strokeRect(px(q[1]),y,px(q[2])-px(q[1]),gr)})},
+  v.d.forEach((q,i)=>{const y=y0+i*h+h*.36,on=q[4]!==false;una(c,q[0],X,y-18,36,600,m.t,"left",FT,MW-330);una(c,q[3]||miles(q[1])+(ingles?" to ":" a ")+miles(q[2]),W-X,y-16,46,800,m.t,"right");c.fillStyle=mezcla(m.p,m.t,.07);c.fillRect(X,y,MW,gr);c.fillStyle=on?m.c:mezcla(m.p,m.t,.3);c.fillRect(px(q[1]),y,px(q[2])-px(q[1]),gr);c.strokeStyle=m.t;c.lineWidth=4;c.strokeRect(px(q[1]),y,px(q[2])-px(q[1]),gr)})},
 /* El plato dividido: d = [[parte de 0 a 1, nombre, destacar]] */
 plato(c,m,v,y0,y1){const R=Math.min((y1-y0)/2-8,330),cx=X+R+(v.cx||0),cy=(y0+y1)/2;c.fillStyle="#fff";c.strokeStyle=m.t;c.lineWidth=6;c.beginPath();c.arc(cx,cy,R,0,7);c.fill();c.stroke();c.lineWidth=3;c.beginPath();c.arc(cx,cy,R*.86,0,7);c.stroke();let a=-Math.PI/2;const r=R*.86,ly=[];v.d.forEach((q,i)=>{const b=a+q[0]*Math.PI*2;c.beginPath();c.moveTo(cx,cy);c.arc(cx,cy,r,a,b);c.closePath();c.fillStyle=q[2]?m.c:mezcla("#ffffff",m.t,.06);c.fill();c.lineWidth=5;c.stroke();const md=(a+b)/2;una(c,q[0]===.5?"1/2":q[0]===.25?"1/4":Math.round(q[0]*100)+" %",cx+Math.cos(md)*r*.56,cy+Math.sin(md)*r*.56+24,64,800,m.t,"center");ly.push(md);a=b});
   const tx=cx+R+44,tw=W-X-tx;if(tw>120)v.d.forEach((q,i)=>{const y=cy-(v.d.length-1)*62+i*124;c.fillStyle=q[2]?m.c:mezcla("#ffffff",m.t,.06);c.strokeStyle=m.t;c.lineWidth=4;c.fillRect(tx,y-26,40,40);c.strokeRect(tx,y-26,40,40);const b=bloque(c,q[1],{max:38,min:24,mw:tw-56,mh:96,peso:q[2]?800:600,lh:1.1});poner(c,b,tx+56,y-24,m.t)})},
@@ -194,13 +194,13 @@ async function dibujar(cv,d,i){const c=cv.getContext("2d"),n=d.slides.length,s=d
   if(num){c.fillStyle=m.c;c.strokeStyle=mm.t;c.lineWidth=5;c.beginPath();c.arc(X+58,y+52,56,0,7);c.fill();c.stroke();una(c,num,X+58,y+77,72,800,m.t,"center");y+=140}
   /* sin dibujo que venga al tema: la frase manda, en grande y sobre el color. Nunca media lámina vacía. */
   if(!graf&&!img&&!esLista){c.fillStyle=m.c;c.fillRect(0,0,W,H);una(c,d.at,X,84,30,700,m.t);if(num){c.fillStyle=m.t;c.beginPath();c.arc(X+58,y-88,56,0,7);c.fill();una(c,num,X+58,y-63,72,800,m.c,"center")}
-    const g=T(c,tt,MW,cb?620:900,210,90,cb?5:7);y=poner(c,g,X,y+10,m.t)+44;if(cb){const r=B(c,s.b,MW,H-y-(s.f?120:80),76,34),hueco=H-(s.f?110:76)-y-r.h;poner(c,r,X,y+Math.max(0,hueco),m.t)}if(s.f)una(c,"Fuente: "+s.f,X,H-52,24,500,m.t,"left",FT,MW);return{ok:true}}
+    const g=T(c,tt,MW,cb?620:900,210,90,cb?5:7);y=poner(c,g,X,y+10,m.t)+44;if(cb){const r=B(c,s.b,MW,H-y-(s.f?120:80),76,34),hueco=H-(s.f?110:76)-y-r.h;poner(c,r,X,y+Math.max(0,hueco),m.t)}if(s.f)una(c,(ingles?"Source: ":"Fuente: ")+s.f,X,H-52,24,500,m.t,"left",FT,MW);return{ok:true}}
   const t=T(c,tt,MW,graf?270:330,graf?104:118,56,graf?3:4);y=poner(c,t,X,y,mm.t)+30;
-  if(esLista){const its=lineasB.map(q=>q.replace(/^[☐□▢•\-–]\s*/,"").replace(/^\d+[.)]\s*/,""));G.lista(c,mm,{d:its},y+8,H-110);if(s.f)una(c,"Fuente: "+s.f,X,H-52,24,500,mm.t,"left",FT,MW);return{ok:true}}
+  if(esLista){const its=lineasB.map(q=>q.replace(/^[☐□▢•\-–]\s*/,"").replace(/^\d+[.)]\s*/,""));G.lista(c,mm,{d:its},y+8,H-110);if(s.f)una(c,(ingles?"Source: ":"Fuente: ")+s.f,X,H-52,24,500,mm.t,"left",FT,MW);return{ok:true}}
   if(cb&&!(v&&v.t==="lista"&&(v.solo||/(^|\s)1[.)]/.test(s.b)))){const b=B(c,s.b,MW,graf?(v.t==="estudio"?230:260):430,graf?46:54,30);y=poner(c,b,X,y,mm.t)+24}
   const piso=H-(s.f&&!(v&&v.t==="estudio")?100:64);
   if(especial)extra(y+16,piso);else if(graf)G[v.t](c,mm,v,y+16,piso,sem,d);else if(img&&H-y>300){const p=colocar(img,foto,y+10,(v&&v.o)||{});if(osc){c.fillStyle=m.c;c.fillRect(0,y+10,W,H-y-10)}imprimir(c,img,p.x,p.y,p.w,p.h,m.t,1,p,d.marca);if(v&&v.anillo)anillo(c,p.x+p.w*v.anillo[0],p.y+p.h*v.anillo[1],v.anillo[2],v.anillo[3]||v.anillo[2],m.m,sem,10)}
-  if(s.f&&!(v&&v.t==="estudio")){if(img&&!graf){const tx=limpio("Fuente: "+s.f);c.font=f(24,500);const w=Math.min(MW,c.measureText(tx).width)+28;c.fillStyle=mm.p;c.fillRect(X-14,H-82,w,46)}una(c,"Fuente: "+s.f,X,H-52,24,500,mm.t,"left",FT,MW)}
+  if(s.f&&!(v&&v.t==="estudio")){if(img&&!graf){const tx=limpio((ingles?"Source: ":"Fuente: ")+s.f);c.font=f(24,500);const w=Math.min(MW,c.measureText(tx).width)+28;c.fillStyle=mm.p;c.fillRect(X-14,H-82,w,46)}una(c,(ingles?"Source: ":"Fuente: ")+s.f,X,H-52,24,500,mm.t,"left",FT,MW)}
   return{ok:H-y>200,y:Math.round(y)}}
 const fuentes=()=>Promise.all([f(100,800),f(40,500),f(40,600),f(40,700),f(40,700,FS),f(30,500,FS)].map(q=>document.fonts.load(q,"áñ1A"))).then(r=>r.every(x=>x.length>0));
 /* Nombres para elegir a mano. */

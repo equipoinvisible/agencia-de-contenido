@@ -79,3 +79,23 @@ test("lo que escribe un agente entra como borrador y no pisa nada", () => con({}
   assert.equal((await mandar("/api/guardar", p)).status, 409);
   assert.throws(() => borrador({ titulo: "a" }, "x.json"), /marca, gancho.*fecha/);
 }));
+
+test("el idioma cambia los recursos y conserva la base", () => con({lang:"en"}, async ({u,f}) => {
+  const antes = fs.readFileSync(f);
+  for (const lang of ["en","es"]) {
+    const get = ruta => fetch(u+ruta, lang === "es" ? {headers:{cookie:"agencia_lang=es"}} : {}).then(r => r.text());
+    assert.ok((await get("/")).includes(`<html lang="${lang}">`));
+    const suf = lang === "en" ? ".en" : "";
+    assert.equal(await get("/config.js"), fs.readFileSync(new URL(`../web/config${suf}.js`, import.meta.url),"utf8"));
+    assert.equal(JSON.parse(await get("/api/todo")).datos.piezas.a.t, "Semana");
+  }
+  assert.deepEqual(fs.readFileSync(f), antes);
+}, {piezas:{a:{t:"Semana"}}}));
+
+test("al guardar por primera vez se conserva el ejemplo elegido", () => con({
+  lang:"es", ejemplo:() => nueva({piezas:{a:{t:"Week"}}})[0]
+}, async ({u,mandar}) => {
+  const headers = {cookie:"agencia_lang=en"};
+  assert.equal((await mandar("/api/guardar", {col:"piezas", id:"a", op:"update", valor:{x:1}}, headers)).status, 200);
+  assert.deepEqual((await (await fetch(u+"/api/todo")).json()).datos.piezas.a, {t:"Week",x:1});
+}));
